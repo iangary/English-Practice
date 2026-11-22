@@ -4,6 +4,16 @@ Log every timed drill and every mock here. "I'll remember" is not a
 tracking system. Copy the row template and fill it in immediately after
 each session — scores decay in memory within hours.
 
+## Coach check-ins
+
+Automated accountability checks land here, not fabricated scores — those
+only ever come from you, timed and self-graded. This table exists so a
+gap in actual drilling is visible at a glance, not buried in silence.
+
+| Date | Finding | Action prescribed |
+|---|---|---|
+| 2026-11-22 | 52 days since the program was built (2026-10-01); Baseline and Drill log below are still completely empty — no session has been logged | Added `TODAY.md`: one 20-minute timed GRE Verbal (Text Completion + Reading) sprint, to be logged as today's Baseline row immediately after |
+
 ## Baseline (Week 0)
 
 | Date | Exam/Section | Score/Band | Time taken | Notes |
