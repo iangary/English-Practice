@@ -58,6 +58,61 @@ both directions in under 3 seconds each, twice in a row, on different days.
 4. mitigate
 5. recalcitrant
 
+## Set 2 (30 more words — do not start these until Set 1 is fully "known")
+
+| Word | Part of speech | Definition | Example sentence |
+|---|---|---|---|
+| Abeyance | n. | temporary suspension or inactivity | The merger was held in **abeyance** pending regulatory approval. |
+| Acrimony | n. | bitterness or anger | The negotiations dissolved into **acrimony** after the deadline passed. |
+| Alacrity | n. | brisk, eager readiness | She accepted the assignment with surprising **alacrity**. |
+| Ascetic | adj./n. | practicing severe self-discipline, avoiding indulgence | The monk's **ascetic** lifestyle left no room for comfort. |
+| Belie | v. | to give a false or misleading impression of | His steady voice **belied** the panic he actually felt. |
+| Castigate | v. | to criticize or punish severely | The auditor's report **castigated** the department for years of lax oversight. |
+| Circumlocution | n. | an indirect, wordy way of saying something | He buried the bad news in so much **circumlocution** that no one noticed it. |
+| Conflagration | n. | a large, destructive fire | The **conflagration** leveled three city blocks before it was contained. |
+| Deleterious | adj. | harmful, often in a gradual or subtle way | Chronic stress has well-documented **deleterious** effects on health. |
+| Disparate | adj. | markedly distinct; fundamentally different | The task force struggled to reconcile such **disparate** priorities. |
+| Equivocate | v. | to use ambiguous language to avoid committing to a position | Rather than answer, the witness **equivocated** for ten full minutes. |
+| Exculpate | v. | to clear from blame or fault | New DNA evidence **exculpated** the man after fifteen years in prison. |
+| Fecund | adj. | fertile; highly productive, especially intellectually | Her **fecund** imagination produced three novels in two years. |
+| Gregarious | adj. | sociable; fond of company | His **gregarious** personality made him the obvious host for the reunion. |
+| Harangue | n./v. | a lengthy, forceful, often aggressive speech | The coach's postgame **harangue** left no player unscathed. |
+| Impecunious | adj. | having little or no money | The **impecunious** playwright pawned his typewriter to pay rent. |
+| Inveterate | adj. | having a long-established habit, unlikely to change | He was an **inveterate** procrastinator, even under deadline pressure. |
+| Lassitude | n. | a state of physical or mental weariness; lack of energy | A deep **lassitude** settled over the office after lunch. |
+| Loquacious | adj. | very talkative | The usually **loquacious** guide fell silent at the summit. |
+| Munificent | adj. | extremely generous | The **munificent** grant funded the clinic for a decade. |
+| Nefarious | adj. | wicked or criminal | The film's villain pursued his **nefarious** scheme from the shadows. |
+| Obdurate | adj. | stubbornly refusing to change one's mind | Despite the data, the board remained **obdurate** on the old pricing model. |
+| Opprobrium | n. | harsh public criticism or disgrace | The senator faced widespread **opprobrium** after the leaked recording. |
+| Perfunctory | adj. | done with minimal effort or reflection, as a routine duty | He gave the proposal a **perfunctory** glance before rejecting it. |
+| Pugnacious | adj. | eager or quick to argue or fight | His **pugnacious** tone turned a simple disagreement into a shouting match. |
+| Querulous | adj. | habitually complaining; peevish | The **querulous** passenger found fault with every seat on the train. |
+| Recondite | adj. | obscure; difficult for most people to understand | The footnotes delved into **recondite** debates in 14th-century theology. |
+| Sycophant | n. | one who flatters powerful people for personal advantage | The new manager quickly surrounded himself with **sycophants**. |
+| Trenchant | adj. | sharp, incisive, and effective in expression | Her **trenchant** critique exposed the flaw the committee had missed. |
+| Vindicate | v. | to clear of blame, or to prove right after doubt | Years later, the data **vindicated** her original, much-mocked hypothesis. |
+
+### Drill: fill in the blank (Set 2)
+
+1. He remained ______ about the proposal even after every board member
+   voted against it.
+2. Her calm expression ______ the fact that she had been up all night
+   worrying.
+3. The CEO's ______ apology — read off a card in under ten seconds —
+   fooled no one.
+4. After the scandal broke, the minister faced open ______ from both the
+   press and his own party.
+5. The professor's footnotes were so ______ that even specialists in the
+   field needed a second reading.
+
+### Answer key
+1. obdurate
+2. belied
+3. perfunctory
+4. opprobrium
+5. recondite
+
 ## Why this matters for Text Completion specifically
 
 GRE Text Completion rarely fails you on "do you know this word" in
