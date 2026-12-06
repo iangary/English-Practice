@@ -71,6 +71,18 @@ meaningless.
   sleep on schedule. Cramming the night before a 3-hour exam is a net
   negative — your brain needs the recovery more than the extra pass.
 
+## Running out of material mid-plan
+
+Each exam folder now has a "Set 2" for vocab/quant and a second reading
+passage, one tier harder than Set 1. Don't touch Set 2 material out of
+boredom or to "mix it up" — gate it behind mastery: move to
+`verbal_vocab_set2.md` only once every Set 1 word passes the two-direction
+test, move to `quant_drills_set2.md` only once Set 1 scores 11–12/12, and
+use `reading_practice_02.md` for IELTS/TOEFL once passage 1 is scoring at
+your target band/score. Rotating to harder material before you've earned
+it just hides weak fundamentals behind the excuse that "the new set is
+just harder."
+
 ## Standing rule for all 10 weeks
 
 Every Sunday, before anything else: review `PROGRESS_LOG.md` for the week,
