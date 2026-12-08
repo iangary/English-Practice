@@ -87,6 +87,48 @@ doubt on specific claims made in the reading passage.
 
 ---
 
+### Set 3 (advanced)
+
+**Reading passage:**
+
+> Many technology companies have redesigned their offices around open
+> floor plans, replacing private offices and high-walled cubicles with
+> shared desks and few physical barriers. Advocates argue this change
+> brings three key benefits. First, removing walls increases spontaneous
+> face-to-face interaction between employees who might not otherwise
+> cross paths, which should increase collaboration. Second, open layouts
+> are typically cheaper to build and reconfigure than private offices,
+> allowing companies to use office space more efficiently as teams grow or
+> shrink. Third, the visibility of an open office is thought to encourage
+> accountability, since employees can see that their colleagues are
+> actively working.
+
+**Lecture transcript:**
+
+> "The trouble is that when researchers actually measured what happens
+> after companies switch to open offices, rather than simply assuming it
+> based on the design intent, the results were almost the opposite of
+> what was predicted. First, several workplace studies that tracked
+> employee interaction before and after a switch to open-plan offices
+> found that face-to-face interaction actually *decreased*, not
+> increased — people adapted to the lack of privacy by wearing
+> headphones and communicating over chat and email instead, since any
+> conversation could now be overheard by the whole floor. Second, the
+> cost savings on construction are frequently offset by lower measured
+> productivity: multiple studies link open offices to more reported
+> interruptions and difficulty concentrating, which for many types of
+> focused work costs the company more in lost output than it saves in
+> rent. Third, the accountability argument assumes visibility improves
+> behavior, but it ignores a well-documented downside: constant visibility
+> increases self-reported stress and the sense of being monitored, which
+> several studies associate with lower, not higher, job satisfaction and
+> retention."
+
+**Your task:** Summarize the lecture's points and explain how they cast
+doubt on specific claims made in the reading passage.
+
+---
+
 ## Task 2: Academic Discussion (10 minutes, ~100 words minimum)
 
 **Protocol:** 10 minutes total, aim for 100–150 words. You must respond
@@ -111,6 +153,30 @@ professor's prompt in your own words.
 
 **Your task:** Write a response that engages directly with at least one
 specific point Maria or David made (agree, push back, or add a new angle
+tied to what they said), and contributes your own reasoned position.
+
+---
+
+### Discussion Set 2
+
+> **Professor:** This week we're discussing children and screen time.
+> Some argue that strict limits on children's screen time are necessary
+> to protect their development, while others think the concern is
+> overstated and depends entirely on content and context rather than
+> raw hours. What is your view?
+>
+> **Student A (Priya):** I think the content matters more than the
+> amount of time. An hour spent on an interactive, educational app seems
+> very different from an hour passively watching unrelated videos, so a
+> single time-based rule misses the real issue.
+>
+> **Student B (Tom):** I'd push back a little — even "educational" apps
+> are often designed to maximize engagement the same way entertainment
+> apps are, using the same attention-grabbing techniques, so I'm not
+> convinced the content distinction is as clean as it sounds in practice.
+
+**Your task:** Write a response that engages directly with at least one
+specific point Priya or Tom made (agree, push back, or add a new angle
 tied to what they said), and contributes your own reasoned position.
 
 ---
