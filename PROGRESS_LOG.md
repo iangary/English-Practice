@@ -31,6 +31,15 @@ is to catch patterns, not one-off slips.
 |---|---|---|---|---|
 | | | | | |
 
+## Coach check-ins
+
+Automated check-ins land here. If a check-in finds the tables above still
+empty, that is the finding — not a glitch.
+
+| Date | Check-in note |
+|---|---|
+| 2026-12-09 | Program scaffolding was committed 2026-10-01 (10-week plan, all drill files). Today is 2026-12-09 — **10 weeks have passed and every table above is still blank.** No baseline, no drill, no mock, zero words logged. This isn't a slow start, it's a stalled one. Action: stop reading plans and take one timed baseline section *today* (`STUDY_PLAN.md` Week 0), log the raw score in the Baseline table immediately after, no editing it for comfort. If real test dates are approaching, the 10-week plan needs to restart now, compressed if necessary — a plan that was never begun gives no information about where you actually stand. |
+
 ## Vocabulary mastery (GRE + academic word list)
 
 Track words you've missed in drills so review is targeted, not a full
