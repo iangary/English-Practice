@@ -72,3 +72,59 @@ not just restated claims.
    the whole score down more than people expect.
 
 Log scores and the single biggest issue in `PROGRESS_LOG.md`.
+
+---
+
+## Set 2 (harder — abstract Part 2 cards, tougher Part 3 follow-ups)
+
+### Part 2, Set 2
+
+> **Describe a time you changed your opinion about something important.**
+> You should say:
+> - what the issue was
+> - what your original opinion was
+> - what made you change your mind
+> and explain how you feel about the issue now.
+
+> **Describe a decision that was difficult for you to make.**
+> You should say:
+> - what the decision was
+> - what the alternatives were
+> - how long it took you to decide
+> and explain what helped you make the final decision.
+
+> **Describe a rule or law you think should be changed.**
+> You should say:
+> - what the rule or law is
+> - why it exists
+> - how you would change it
+> and explain what effect this change would have.
+
+These are harder than Set 1 because there's no concrete object/place/
+event to describe — you must construct the narrative's substance
+yourself. Running out of material at 90 seconds here usually means you
+jumped straight to opinions without first establishing concrete context
+(when, where, who was involved) the way you would for a "describe a
+place" card.
+
+### Part 3, Set 2 (use directly after a card above)
+
+- Do people in your country generally find it easy or difficult to admit
+  they were wrong about something? Why do you think that is?
+- Some people argue that laws change too slowly to keep up with society.
+  Do you agree?
+- Is it better for an individual to make an important decision alone, or
+  to involve others? Does this depend on the type of decision?
+- How do you think social media has changed the way people form and
+  express opinions on controversial issues?
+
+### Harder self-audit (Set 2 specifically)
+
+- For abstract cards: did you ground your answer in one specific,
+  concrete example within the first 15 seconds, or did you stay abstract
+  the whole 2 minutes? Concrete detail is what separates Band 7 from
+  Band 6 on these harder cards.
+- For Part 3: did you give a reasoned, qualified answer ("it depends on
+  X, because...") rather than a flat yes/no followed by one example?
+  Band 7+ Part 3 explicitly rewards the ability to discuss an issue from
+  multiple angles, unprompted.

@@ -130,3 +130,86 @@ tied to what they said), and contributes your own reasoned position.
 
 Log your self-estimated score (0–30 equivalent) and the single biggest
 gap in `PROGRESS_LOG.md`.
+
+---
+
+## Task 1: Integrated Writing — Set 3 (harder: three-point rebuttal with internal nuance)
+
+### Set 3
+
+**Reading passage:**
+
+> Many museums have begun experimenting with "deaccessioning" — selling
+> pieces from their permanent collections — to fund new acquisitions or
+> cover operating costs. Supporters argue this practice is justified for
+> three reasons. First, museums typically display only a small fraction
+> of their total holdings at any time, so selling rarely-displayed pieces
+> does not meaningfully reduce what the public can actually see. Second,
+> proceeds can be reinvested in works that better reflect contemporary
+> scholarship or diversify a collection historically skewed toward a
+> narrow set of artists. Third, well-regulated deaccessioning, limited to
+> proceeds used only for future acquisitions rather than general
+> operating expenses, prevents any risk of museums simply liquidating art
+> to cover unrelated budget shortfalls.
+
+**Lecture transcript:**
+
+> "Each of these arguments sounds more reassuring in theory than it holds
+> up in practice. First, the claim that rarely-displayed works don't
+> matter to the public ignores that scholars and specialists — not just
+> casual visitors — rely on museums retaining comprehensive collections
+> for research that may only become relevant decades later; a piece
+> irrelevant to current scholarship can become essential to a future
+> question nobody's asked yet, and once it's sold into a private
+> collection, it may vanish from public access and academic study
+> entirely. Second, 'reinvesting in works that reflect contemporary
+> scholarship' assumes the museum's current curatorial judgment is wiser
+> than history's — but curatorial fashions shift, and a piece sold today
+> as unfashionable has, in multiple documented cases, later been
+> recognized as exactly the kind of work the field most needed preserved.
+> Third, and this is the part that should concern people most: several
+> museums that initially pledged proceeds strictly for acquisitions later
+> quietly expanded the allowed uses during a budget crisis, precisely the
+> slippery slope the 'well-regulated' framing was supposed to prevent."
+
+**Your task:** Summarize the lecture's points and explain how they cast
+doubt on specific claims made in the reading passage.
+
+---
+
+## Task 2: Academic Discussion — Set 2 (harder: students partially agree, forcing a finer distinction)
+
+> **Professor:** This week we're discussing whether standardized testing
+> is a fair way to evaluate student ability across different school
+> systems. Share your view.
+>
+> **Student A (Priya):** I think standardized tests are necessary because
+> without a common measure, there's no way to fairly compare students
+> from different schools with wildly different grading standards. A
+> shared test at least gives everyone the same questions.
+>
+> **Student B (Marcus):** I partly agree with Priya — I get why a common
+> measure seems fair on paper. But "same questions for everyone" isn't
+> actually fair if students had very different access to test prep
+> resources beforehand. The test is standardized; the preparation for it
+> isn't.
+
+**Your task:** Write a response that engages with the specific tension
+Marcus raises (a standardized test can be procedurally uniform while
+still reflecting unequal preparation), and contribute your own reasoned
+position — note that simply "agreeing with Priya" or "agreeing with
+Marcus" without addressing this specific tension will read as
+underdeveloped, since both students already partially agree with each
+other.
+
+---
+
+## Harder self-audit (Set 3 / Set 2 specifically)
+
+- Integrated Set 3: the lecture makes three *distinct* counterpoints to
+  three *distinct* reading claims — did your essay keep them in clearly
+  separated paragraphs mapped 1-to-1 to the reading's claims, or did they
+  blur together?
+- Discussion Set 2: did you address the specific nuance (uniform test,
+  non-uniform preparation) rather than restating the general "is testing
+  fair" debate at a level neither student was actually arguing at?

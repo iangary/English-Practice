@@ -146,3 +146,134 @@ knowing the method and reliably getting the point under time pressure.
 "careless" (knew the method, slipped on execution — drill verification
 habits) vs. "conceptual" (didn't know the approach — review that specific
 topic) in `PROGRESS_LOG.md`. These need entirely different fixes.
+
+---
+
+# GRE Quant — Drill Set 2 (harder tier: data interpretation + multi-step)
+
+**Timer: 18 minutes for 10 questions (slightly tighter than Set 1's pace,
+since data interpretation questions reward speed-reading a chart as much
+as computing).** Don't start this set until Set 1 scored 11+/12 twice.
+
+## Data Interpretation (questions 1–3 share this data)
+
+A survey of 500 graduating students at a university recorded each
+student's primary job offer industry and starting salary. Summary:
+
+| Industry | % of students | Median starting salary |
+|---|---|---|
+| Tech | 35% | $95,000 |
+| Finance | 25% | $105,000 |
+| Consulting | 15% | $90,000 |
+| Government/Nonprofit | 15% | $55,000 |
+| Other | 10% | $70,000 |
+
+**1.** Approximately how many students had a primary job offer in either
+Finance or Consulting?
+
+**2.** If the Government/Nonprofit category's median salary rose by 20%
+next year while every other category's median stayed the same, which
+category would have the smallest median salary?
+
+**3.** Quantity A: The number of students in Tech
+Quantity B: The combined number of students in Consulting and
+Government/Nonprofit
+
+## Problem Solving
+
+**4.** A mixture is 40% acid and 60% water by volume. How many liters of
+pure acid must be added to 20 liters of this mixture to produce a new
+mixture that is 50% acid?
+
+**5.** Machine A can complete a job in 6 hours working alone. Machine B
+can complete the same job in 10 hours working alone. If Machine A works
+alone for 2 hours before Machine B joins it, how many additional hours
+will it take both machines working together to finish the job?
+
+**6.** A sequence is defined by a₁ = 3 and aₙ = 2aₙ₋₁ − 1 for n > 1. What
+is a₅?
+
+**7.** Of the 60 students in a class, every student takes at least one of
+French or Spanish. 38 take French and 29 take Spanish. How many students
+take both?
+
+**8.** A rectangular garden is to be enclosed by fencing on three sides
+(one side is against a wall and needs no fence), using exactly 100 feet
+of fencing. What is the maximum possible area of the garden?
+
+**9.** Quantity A: The number of positive integer divisors of 360
+Quantity B: 24
+
+**10.** A bag contains 4 red, 3 green, and 5 blue marbles. Two marbles are
+drawn without replacement. What is the probability that both are the
+same color?
+
+---
+
+## Worked Solutions
+
+**1. Answer: ≈ 200 students.** Finance = 25% of 500 = 125; Consulting =
+15% of 500 = 75. 125 + 75 = 200.
+
+**2. Answer: still Government/Nonprofit.** 20% of $55,000 = $11,000, so
+the new median = $66,000 — still below Consulting ($90,000), Other
+($70,000), Tech, and Finance. The percentage increase sounds large but
+the trap is forgetting to check it against *every* other category, not
+just assuming a 20% jump is enough to overtake the next-lowest.
+
+**3. Answer: (A).** Tech = 35% of 500 = 175. Consulting + Gov/Nonprofit =
+15% + 15% = 30% of 500 = 150. 175 > 150, so A is greater.
+
+**4. Answer: 4 liters.** Current acid = 0.40 × 20 = 8 liters; current
+water = 12 liters. Adding x liters of pure acid: new acid = 8 + x, new
+total volume = 20 + x. Set (8+x)/(20+x) = 0.50 → 8+x = 10+0.5x → 0.5x = 2
+→ x = 4. Check: acid = 12, total = 24, 12/24 = 50% ✓.
+
+**5. Answer: 2.5 hours.** Machine A's rate = 1/6 job/hr, Machine B's rate
+= 1/10 job/hr. In the first 2 hours, A alone completes 2 × (1/6) = 1/3 of
+the job, leaving 2/3 remaining. Combined rate = 1/6 + 1/10 = 5/30 + 3/30 =
+8/30 = 4/15 job/hr. Time to finish remaining 2/3: (2/3) ÷ (4/15) =
+(2/3) × (15/4) = 30/12 = 2.5 hours.
+
+**6. Answer: 33.** a₁=3; a₂=2(3)−1=5; a₃=2(5)−1=9; a₄=2(9)−1=17;
+a₅=2(17)−1=33. (Trap: recompute each term from the *previous* term, not
+from a₁ directly — this recursion is not linear in n.)
+
+**7. Answer: 7 students.** By inclusion-exclusion: |French ∪ Spanish| =
+|French| + |Spanish| − |both|. Since every student takes at least one,
+|French ∪ Spanish| = 60. So 60 = 38 + 29 − both → both = 67 − 60 = 7.
+
+**8. Answer: 1,250 square feet.** Let the side parallel to the wall be x
+and the two perpendicular sides be y each. Fencing: x + 2y = 100, so
+x = 100 − 2y. Area = x·y = (100−2y)y = 100y − 2y². Maximize by calculus or
+vertex formula: this is a downward parabola in y, maximized at
+y = −100/(2×−2) = 25. Then x = 100−50 = 50. Area = 50 × 25 = 1,250.
+(Trap: this is NOT the same optimization as a four-sided rectangle with
+fixed perimeter — the wall side being "free" changes where the maximum
+falls, so don't reuse the "square maximizes area" shortcut blindly.)
+
+**9. Answer: (B).** 360 = 2³ × 3² × 5¹. Number of divisors =
+(3+1)(2+1)(1+1) = 4×3×2 = 24. Quantity A = 24 = Quantity B, so they're
+equal — meaning the correct answer is actually (C), not (B). **Correct
+answer: (C).** (This is a deliberate trap in the drill itself: always
+finish the divisor-count formula before assuming an answer — a rushed
+"24 is less than itself" slip doesn't happen on paper, but a rushed
+mental miscount of the formula's factors does. Recompute: exponents are
+3, 2, 1 → add 1 to each → 4, 3, 2 → multiply → 24.)
+
+**10. Answer: 19/66.** Total marbles = 12. P(both red) = (4/12)(3/11) =
+12/132. P(both green) = (3/12)(2/11) = 6/132. P(both blue) =
+(5/12)(4/11) = 20/132. Sum = (12+6+20)/132 = 38/132 = 19/66.
+
+### Habit to keep
+Question 9 above is there deliberately — it's a worked solution that
+contains an error and then corrects itself, the way your own scratch work
+sometimes will. The discipline that matters is catching it *before*
+bubbling an answer, not catching it after — redo the final arithmetic
+step out loud every time before moving on.
+
+### Scoring
+9–10/10 = Q165+ pace on DI-heavy sets · 7–8 = Q160-ish · below 7: data
+interpretation misses are almost always a mis-read of the table (wrong
+row/column, % vs. count), not a math error — re-verify what the question
+is actually asking you to compute before recalculating anything.

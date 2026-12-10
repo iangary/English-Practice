@@ -93,3 +93,37 @@ opinion on the topic — critique the *reasoning* as given).
 
 Log a self-estimated 0–6 score and your single biggest gap in
 `PROGRESS_LOG.md`.
+
+---
+
+## Issue Task prompts, Set 2 (harder: require you to define a vague term first)
+
+These prompts contain a key term left deliberately undefined by the
+prompt itself — a 6.0 response defines its terms explicitly before
+arguing; a 4.0 response argues as if the term's meaning were obvious.
+
+**5.** "True creativity requires breaking rules, not following them."
+Discuss the extent to which you agree or disagree, considering ways in
+which the statement might or might not hold true. (Before outlining,
+decide explicitly what you mean by "rules" — technical conventions?
+social norms? Your essay's quality depends heavily on this choice.)
+
+**6.** "The value of an education should be measured by its practical
+outcomes, such as employment and income, rather than by any other
+standard." Discuss the extent to which you agree or disagree, addressing
+the most compelling reasons that could be used to challenge your
+position. (Define "value" explicitly — value to whom: the individual,
+the employer, or society? Different definitions support different
+theses.)
+
+### Extra 10-minute drill: the "define your terms" step
+
+Before outlining either prompt above, write one sentence stating exactly
+what you take the vague key term to mean for the purposes of your essay.
+Graders cannot penalize you for choosing a reasonable, stated definition
+and arguing consistently within it — but an essay that silently shifts
+what "creativity" or "value" means between paragraphs reads as
+incoherent even if each individual sentence is well written.
+
+Log a self-estimated 0–6 score and whether your definition stayed
+consistent throughout the essay in `PROGRESS_LOG.md`.

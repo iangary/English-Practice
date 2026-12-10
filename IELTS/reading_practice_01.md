@@ -137,3 +137,145 @@ radiation, and redesigning street layouts to improve __(13)__.
 7–8 = Band 6. Below 7: re-read paragraphs you missed and identify
 *which word* in the question misled you — IELTS Reading wrong answers are
 almost always a precise-wording problem, not a comprehension problem.
+
+---
+
+# IELTS Academic Reading — Practice Passage 2 (harder tier)
+
+**Timer: 18 minutes — two minutes tighter than Passage 1. This passage
+has denser hedging language ("may," "some researchers argue," "it has
+been suggested") that you must track precisely to avoid TRUE/FALSE/NOT
+GIVEN traps.**
+
+## The Overjustification Effect
+
+**A.** For much of the twentieth century, behavioral psychology operated
+on a simple premise: rewarding a behavior increases the likelihood that
+behavior will be repeated. This principle, foundational to operant
+conditioning, seemed to apply straightforwardly to human motivation as
+well as animal learning, and it shaped decades of practice in education
+and the workplace, where external rewards—gold stars, bonuses, prizes—
+were assumed to reliably increase desired behavior regardless of context.
+
+**B.** A series of experiments beginning in the early 1970s complicated
+this assumption considerably. In one influential study, researchers
+observed children who already enjoyed drawing with markers during free
+play, a behavior understood to be intrinsically motivated—done for its
+own sake, without external incentive. The children were then split into
+groups: one was promised a reward for drawing, one received an
+unexpected reward afterward with no prior promise, and one received no
+reward at all. When later observed again during free play, children who
+had been promised a reward in advance spent significantly less time
+drawing than either of the other two groups, despite having shown equal
+initial interest. The researchers termed this the overjustification
+effect: introducing an expected external reward for an already
+intrinsically enjoyable activity can undermine, rather than reinforce,
+the original motivation.
+
+**C.** Subsequent research sought to clarify the boundary conditions of
+this effect, since it appeared to directly contradict simple
+reinforcement theory. One influential explanation, self-perception
+theory, proposes that people infer their own motivations by observing
+their behavior much as an outside observer would; a child who sees
+themselves drawing *in order to* receive a promised reward may
+reasonably conclude that the reward, not genuine interest, is the primary
+reason for the activity, a reinterpretation that persists even once the
+reward is removed. Critically, researchers found that unexpected
+rewards—and rewards tied to the quality of performance rather than merely
+to engaging in the activity at all—did not reliably produce the same
+undermining effect, suggesting the mechanism depends specifically on
+whether a reward is anticipated and whether it signals genuine
+competence or merely compliance.
+
+**D.** The practical implications have been debated extensively,
+particularly in education. Some researchers have cautioned against an
+overcorrection: eliminating all external rewards from classrooms on the
+assumption that intrinsic motivation alone will sustain engagement
+overlooks the reality that not all required academic tasks are
+intrinsically interesting to begin with, and for such tasks, the
+overjustification effect—which specifically concerns the *undermining*
+of pre-existing intrinsic interest—may not apply, since there is no
+intrinsic interest present to undermine. Others argue that the more
+robust lesson is about *how* rewards are framed: rewards framed as
+informational feedback on competence tend to be less corrosive to
+motivation than rewards framed as straightforward payment for
+compliance, even when the monetary or material value is identical.
+
+**E.** More recent meta-analyses have moderated the strength of the
+original claims, finding that the overjustification effect, while real,
+is considerably smaller in magnitude across the full body of research
+than the most widely cited early studies suggested, and that it is
+particularly sensitive to how researchers operationally define and
+measure "intrinsic motivation" after the fact. This has led some critics
+to suggest that popular accounts of the effect—frequently invoked in
+management and parenting advice to argue against any use of incentives—
+have outpaced what the underlying research robustly supports, even as
+the core phenomenon itself remains a recognized part of motivational
+psychology.
+
+---
+
+## Questions 1–5: Do the following statements agree with the information in the passage?
+
+Write **TRUE**, **FALSE**, or **NOT GIVEN**.
+
+1. Before the 1970s, operant conditioning assumed that external rewards
+   generally increase the likelihood a behavior is repeated.
+2. In the marker-drawing study, children who received an unexpected
+   reward showed the same drop in later interest as children who were
+   promised a reward in advance.
+3. Self-perception theory suggests people infer their own motivations by
+   observing their own behavior.
+4. According to paragraph D, the overjustification effect applies
+   equally to tasks that were never intrinsically interesting in the
+   first place.
+5. Recent meta-analyses have found the overjustification effect to be
+   nonexistent.
+
+## Questions 6–9: Match each idea (6–9) with the correct paragraph (A–E).
+
+6. A description of how a reward's framing (informational vs.
+   compliance-based) affects its impact on motivation.
+7. A caution that recent research has found the effect to be smaller
+   than originally reported.
+8. The original experimental description that gave the effect its name.
+9. An explanation of the psychological mechanism proposed to underlie
+   the effect.
+
+## Questions 10–13: Complete the summary. Use **NO MORE THAN TWO WORDS** from the passage for each answer.
+
+The overjustification effect describes how an expected external reward
+can undermine __(10)__ motivation for a task someone already found
+enjoyable. One explanation, __(11)__ theory, holds that people
+reinterpret their own motives based on their observed behavior. Research
+suggests the effect is weaker when rewards are __(12)__ rather than
+expected, or when they are framed as feedback on __(13)__ rather than as
+simple payment.
+
+---
+
+## Answer Key
+
+1. **TRUE** — "rewarding a behavior increases the likelihood that
+   behavior will be repeated... shaped decades of practice."
+2. **FALSE** — the unexpected-reward group showed no significant drop;
+   only the promised-reward group did.
+3. **TRUE** — directly stated in paragraph C.
+4. **FALSE** — paragraph D states the effect "may not apply, since there
+   is no intrinsic interest present to undermine" for non-intrinsically-
+   interesting tasks.
+5. **NOT GIVEN** — paragraph E says the effect is "considerably smaller
+   in magnitude," not nonexistent; "the core phenomenon itself remains a
+   recognized part of motivational psychology."
+6. **D** 7. **E** 8. **B** 9. **C**
+10. **intrinsic**
+11. **self-perception**
+12. **unexpected**
+13. **competence**
+
+### Scoring
+13/13 = Band 9 · 11–12 = Band 8 · 9–10 = Band 7 · below 9: this passage
+is dense with hedged claims — for every miss, check whether the passage
+actually said "may," "suggests," or "some researchers" where you read it
+as a flat, unqualified claim (or vice versa). That hedging distinction is
+exactly what separates TRUE from NOT GIVEN at this difficulty level.

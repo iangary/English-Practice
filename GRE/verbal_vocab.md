@@ -65,3 +65,79 @@ isolation — it fails you on whether you correctly identified the
 sentence's **logical direction** (same-direction clue vs. contrast clue)
 before you even got to picking the word. Drill the logic in
 `text_completion_practice.md` using these words once you've learned them.
+
+---
+
+# GRE Verbal — High-Frequency Vocabulary, Set 2 (30 words, harder tier)
+
+**Do not start Set 2 until you can do both directions of Set 1 in under 3
+seconds, twice, on different days.** These words are lower-frequency and
+more easily confused with near-synonyms — that confusability is exactly
+what makes them score-relevant at V162+.
+
+| Word | Part of speech | Definition | Example sentence |
+|---|---|---|---|
+| Abeyance | n. | temporary suspension or inactivity | The merger talks were placed in **abeyance** pending the regulator's review. |
+| Anodyne | adj./n. | not likely to offend or provoke; a soothing remedy | The CEO's **anodyne** statement sidestepped every substantive question. |
+| Apostate | n. | one who abandons a religious or political belief | Former party members branded him an **apostate** for breaking ranks. |
+| Approbation | n. | approval, praise | The young architect's design won unexpected **approbation** from the usually harsh jury. |
+| Bellicose | adj. | eager to fight; aggressively hostile | The ambassador's **bellicose** rhetoric alarmed allies hoping for de-escalation. |
+| Circumlocution | n. | an indirect, roundabout way of speaking | His answer was pure **circumlocution** — three minutes without ever saying "no." |
+| Contumacious | adj. | stubbornly disobedient to authority | The **contumacious** witness refused to answer even under direct order from the judge. |
+| Deleterious | adj. | harmful, often in a subtle or gradual way | Researchers documented the **deleterious** effects of chronic sleep loss on memory. |
+| Didactic | adj. | intended to teach, often excessively moralizing | Critics found the novel's ending too **didactic**, sacrificing story for a lesson. |
+| Dilettante | n. | a dabbler; one with superficial knowledge of an area | He dismissed the self-taught critic as a mere **dilettante**, despite her sharp insights. |
+| Equivocate | v. | to use ambiguous language to avoid committing to a position | Pressed for a yes-or-no answer, the spokesperson continued to **equivocate**. |
+| Exculpate | v. | to clear from blame | New evidence ultimately **exculpated** the defendant who had spent a decade in prison. |
+| Exigent | adj. | urgent, demanding immediate attention | The crew faced an **exigent** decision as the storm closed in faster than forecast. |
+| Expurgate | v. | to remove objectionable material from a text | The textbook publisher **expurgated** several passages before the edition reached schools. |
+| Gainsay | v. | to deny or contradict | No one dared **gainsay** the founder's decision, however questionable it seemed. |
+| Inchoate | adj. | just begun and not fully formed | The proposal remained **inchoate**, more a set of hopes than a workable plan. |
+| Ingenuous | adj. | innocent and unsuspecting; naive | Her **ingenuous** trust in the salesman's promises cost her the deposit. |
+| Inveterate | adj. | long-established, habitual | An **inveterate** collector, he could not pass a used bookstore without entering. |
+| Lassitude | n. | a state of physical or mental weariness | The humid afternoon induced a **lassitude** that no amount of coffee could cure. |
+| Mendacious | adj. | lying, untruthful | The report exposed a pattern of **mendacious** claims in the company's marketing. |
+| Obsequious | adj. | excessively eager to please or obey | The **obsequious** assistant agreed with every suggestion, however contradictory. |
+| Perfunctory | adj. | done routinely, with minimal effort or interest | His **perfunctory** apology convinced no one that he regretted anything. |
+| Placate | v. | to calm or appease | The airline offered vouchers to **placate** the stranded passengers. |
+| Precocious | adj. | showing advanced ability or maturity unusually early | The **precocious** eight-year-old was already debating ethics with her teachers. |
+| Prodigal | adj./n. | wastefully extravagant; one who spends recklessly | The **prodigal** heir burned through the family fortune within a decade. |
+| Propitious | adj. | favorable; giving a good sign for the future | Investors called the merger timing **propitious**, just ahead of the sector's rebound. |
+| Puerile | adj. | childish, immature | The senators traded **puerile** insults instead of debating the actual bill. |
+| Sycophant | n. | one who flatters powerful people for personal gain | The court was full of **sycophants** eager to echo the king's every opinion. |
+| Trenchant | adj. | sharp, incisive, forceful in expression | Her **trenchant** critique dismantled the study's methodology point by point. |
+| Vitiate | v. | to spoil, make ineffective, or corrupt | A single procedural error can **vitiate** an otherwise sound legal argument. |
+
+## Drill: fill in the blank (cover the answer key below)
+
+1. The minister's ______ response — all style, no substance — satisfied
+   no one who wanted an actual answer.
+2. Despite the scandal, his ______ supporters continued to defend him
+   without question.
+3. The treaty talks were put into ______ after the coalition government
+   collapsed.
+4. New DNA evidence finally ______ the man who had been wrongly convicted
+   two decades earlier.
+5. His ______ remarks about the merger's inevitability turned out to be
+   premature and, ultimately, false.
+
+### Answer key
+1. circumlocutory / anodyne (either fits — "anodyne" if emphasizing
+   inoffensiveness, "circumlocutory" if emphasizing evasiveness)
+2. sycophantic / obsequious
+3. abeyance
+4. exculpated
+5. mendacious
+
+## Confusable pairs worth drilling separately
+
+These are frequently mismatched in Sentence Equivalence because they
+sound similar in register but diverge in meaning — log any you mix up:
+
+- **Exculpate** (clear of blame) vs. **Inculpate** (implicate in blame) —
+  opposite meanings, one-letter-prefix difference.
+- **Perfunctory** (minimal effort, routine) vs. **Precocious** (advanced
+  for one's age) — unrelated meanings that some test-takers conflate
+  purely from surface unfamiliarity.
+- **Ingenuous** (naive) vs. **Ingenious** (clever) — a classic GRE trap;
+  they differ by one letter and mean nearly opposite things in context.

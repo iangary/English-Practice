@@ -165,3 +165,174 @@ most important ideas in the passage.
 section pace · 7–8 ≈ 24–27 · 5–6 ≈ 20–23 · below 5: re-read for inference
 questions specifically — they're where TOEFL readers usually lose points
 that vocabulary knowledge alone won't recover.
+
+---
+
+# TOEFL Reading — Practice Passage 2 (harder tier)
+
+**Timer: 17 minutes — the real per-passage pace, no cushion this time.**
+
+## Coral Bleaching and Symbiotic Breakdown
+
+**[1]** Coral reefs, despite covering less than one percent of the ocean
+floor, support an estimated quarter of all marine species, a
+disproportion made possible by a symbiotic relationship between coral
+polyps and microscopic algae called zooxanthellae that live within the
+coral's tissue. The algae photosynthesize, supplying the coral with the
+majority of its energy and giving reefs their characteristic vivid
+coloration, while the coral provides the algae a protected habitat and
+compounds necessary for photosynthesis. This relationship is remarkably
+efficient under stable conditions but also, researchers have found,
+remarkably fragile under thermal stress.
+
+**[2]** When water temperatures rise even slightly above a reef's normal
+seasonal maximum for a sustained period, the symbiosis breaks down: the
+coral expels its zooxanthellae, leaving behind the coral's translucent
+tissue over a stark white calcium carbonate skeleton, a phenomenon known
+as coral bleaching. Critically, bleaching itself is not synonymous with
+death—a bleached coral is alive but severely compromised, having lost its
+primary energy source, and if favorable temperatures return quickly
+enough, some corals can reacquire zooxanthellae and recover. The longer
+a coral remains bleached, however, the more its energy reserves deplete,
+and prolonged bleaching events are strongly associated with eventual
+coral mortality, particularly when compounded by disease, which
+bleached corals are considerably more susceptible to contracting.
+
+**[3]** For decades, the prevailing explanation for why corals expel
+their algal partners under heat stress centered on photosynthetic damage:
+elevated temperatures disrupt the algae's photosynthetic machinery,
+causing it to generate excess reactive oxygen species—unstable molecules
+that are toxic to surrounding cells—and the coral, in this view, expels
+the algae essentially as a protective measure against this cellular
+damage. This explanation accounted for much of the observed pattern but
+left certain cases unresolved, including instances where bleaching
+occurred at temperatures too modest to produce the degree of
+photosynthetic damage the model predicted.
+
+**[4]** More recent research has proposed a complementary mechanism,
+suggesting that the coral host's own cellular stress response, not solely
+damage originating in the algae, plays a significant independent role: a
+coral's cells may initiate the expulsion process as a direct response to
+thermal stress experienced by the coral itself, somewhat independently of
+the algae's photosynthetic state. This reframing does not displace the
+photosynthetic-damage model so much as supplement it, suggesting that
+bleaching results from stress signals converging from both partners in
+the symbiosis rather than originating unilaterally from algal
+malfunction, a nuance with direct implications for conservation: if coral
+host physiology matters independently, then breeding or identifying heat-
+tolerant coral hosts—not just heat-tolerant algal strains—becomes a
+separate and necessary conservation strategy.
+
+**[5]** This has motivated active research into "assisted evolution,"
+including selective breeding of corals that have survived previous
+bleaching events, in the hope that some portion of thermal tolerance is
+heritable, and experimental inoculation of coral with naturally
+heat-tolerant zooxanthellae strains sourced from reefs that already
+experience unusually warm water as a matter of course. Critics of these
+interventions caution that assisted evolution, while promising in
+controlled settings, remains unproven at the reef scale, and that
+resources devoted to it should not substitute for addressing the
+underlying driver of rising ocean temperatures, since even a
+heat-tolerant reef has finite limits that continued warming will
+eventually exceed.
+
+---
+
+## Questions
+
+**1. Vocabulary in context:** "Disproportion" in paragraph 1 is closest
+in meaning to
+(A) a cooperative relationship (B) an imbalance between two figures
+(C) a type of coral species (D) a measurement error
+
+**2.** According to paragraph 1, zooxanthellae provide coral primarily
+with
+(A) protection from predators (B) a hard calcium carbonate skeleton
+(C) energy through photosynthesis (D) resistance to disease
+
+**3. Inference:** It can be inferred from paragraph 2 that a bleached
+coral that is NOT exposed to a quick return of favorable temperatures is
+(A) certain to die within 24 hours
+(B) at increased risk of depleting its energy reserves and succumbing to
+    disease
+(C) unaffected, since bleaching has no connection to coral mortality
+(D) guaranteed to recover its original algae population regardless of
+    conditions
+
+**4.** The word "unresolved" in paragraph 3 refers to cases where
+(A) bleaching occurred at temperatures too mild to match the
+    photosynthetic-damage model's predictions
+(B) corals recovered fully without losing any zooxanthellae
+(C) researchers could not detect any zooxanthellae in the coral at all
+(D) reactive oxygen species were absent from all tested samples
+
+**5.** According to paragraph 4, the newer research proposes that
+bleaching may result from
+(A) algal malfunction alone, with no role for the coral host
+(B) stress responses originating independently in the coral host, in
+    addition to algal photosynthetic damage
+(C) a complete replacement of the original photosynthetic-damage model
+(D) factors entirely unrelated to temperature
+
+**6. Function:** Why does the author mention "breeding or identifying
+heat-tolerant coral hosts" in paragraph 4?
+(A) To introduce an entirely new topic unrelated to bleaching
+(B) To illustrate a practical conservation implication that follows from
+    the coral-host-stress mechanism described in that paragraph
+(C) To argue that algal heat tolerance is irrelevant to conservation
+(D) To contradict the claim that assisted evolution is being researched
+
+**7.** According to paragraph 5, critics of assisted evolution strategies
+caution that
+(A) these strategies have already definitively failed at reef scale
+(B) resources devoted to them should not substitute for addressing the
+    root cause of rising ocean temperatures
+(C) selective breeding of coral is biologically impossible
+(D) heat-tolerant zooxanthellae strains do not exist anywhere
+
+**8. Insert-text:** *"This made the timing of intervention, not only its
+method, a critical variable in reef conservation."* Where does this best
+fit — after which sentence in paragraph 2?
+
+**9. Rhetorical purpose:** Why does the author present the
+photosynthetic-damage model before introducing the coral-host-stress
+model?
+(A) To show that the newer model completely disproves the older one
+(B) To establish the prevailing explanation first, then show how new
+    research refines and supplements rather than replaces it
+(C) Because the newer model was actually proposed first historically
+(D) To argue that neither model has any scientific support
+
+**10. Prose Summary:** Introductory sentence: *"Coral bleaching results
+from the breakdown of a heat-sensitive symbiotic relationship, and
+researchers are exploring ways to make that relationship more resilient."*
+Select the **THREE** answer choices that express the most important ideas.
+
+(A) Coral bleaching occurs when heat-stressed coral expels its
+    photosynthetic algal partners, losing its main energy source.
+(B) Newer research suggests the coral host's own stress response, not
+    only algal damage, contributes to bleaching.
+(C) Bleached coral always dies within days regardless of temperature.
+(D) Assisted evolution approaches, including selective breeding and algal
+    inoculation, are being researched as conservation strategies.
+(E) Zooxanthellae are a type of fish that lives near coral reefs.
+(F) Reactive oxygen species are entirely harmless to coral tissue.
+
+---
+
+## Answer Key
+
+1. **B** 2. **C** 3. **B** 4. **A** 5. **B** 6. **B** 7. **B**
+8. Best placed directly after the sentence ending "...prolonged
+   bleaching events are strongly associated with eventual coral
+   mortality, particularly when compounded by disease, which bleached
+   corals are considerably more susceptible to contracting" — it
+   generalizes the time-sensitivity just established.
+9. **B** 10. **A, B, D**
+
+### Scoring
+9–10 ≈ 28–30 section pace · 7–8 ≈ 24–27 · 5–6 ≈ 20–23 · below 5: this
+passage's two-model structure (older model → newer complementary model)
+is a common TOEFL pattern — practice explicitly labeling "model 1" and
+"model 2" claims as you read instead of blending them, which is where
+most comprehension errors on this passage type originate.

@@ -77,3 +77,61 @@ question is still a weak answer).
   summarize your actual argument, or just restate the question?
 
 Log the band estimate and the single biggest flaw in `PROGRESS_LOG.md`.
+
+---
+
+## Prompts, Set 2 (harder/more abstract — for Band 7.5+ targets)
+
+These are deliberately more abstract than Set 1. A Band 6 writer treats
+an abstract prompt by retreating to generic claims; a Band 8 writer finds
+a specific, defensible angle and commits to it.
+
+**Opinion (agree/disagree):**
+11. "Progress is impossible without change, and those who cannot change
+    their minds cannot change anything." To what extent do you agree
+    that the ability to change one's opinion is essential to societal
+    progress?
+12. Some argue that a country's economic growth should never be pursued
+    at the expense of its traditional culture. To what extent do you
+    agree or disagree?
+
+**Discuss both views:**
+13. Some people believe that success in life is primarily determined by
+    factors outside an individual's control (such as family background
+    or luck), while others believe it is primarily determined by an
+    individual's own effort and choices. Discuss both views and give
+    your own opinion.
+14. Some believe that the increasing ability to predict natural disasters
+    will eventually make them far less deadly, while others believe
+    human settlement patterns will continue to put more people at risk
+    regardless of prediction technology. Discuss both views and give your
+    opinion.
+
+**Problem/solution:**
+15. In many countries, young people are reportedly experiencing
+    historically high levels of anxiety and stress. What do you believe
+    are the causes of this, and what measures could be taken to address
+    it?
+16. As international travel and trade increase, so does the risk of
+    disease spreading rapidly between countries. What problems does this
+    cause, and what measures should governments take to reduce this risk?
+
+**Two-part question:**
+17. Many people now get their news primarily from social media rather
+    than from traditional news organizations. Is this a positive or
+    negative development?
+18. Some believe artificial intelligence will eliminate more jobs than it
+    creates. Do you agree or disagree?
+
+## Harder self-audit (apply after Set 2 essays specifically)
+
+- Did you actually commit to a **specific** thesis, or does your thesis
+  still work if you swapped in the opposite topic? (If "education helps
+  society" could just as easily be "technology helps society" with no
+  rewriting needed, your thesis isn't specific enough to the prompt.)
+- For "discuss both views" prompts: did you give each view a genuinely
+  fair hearing (a real supporting reason, not a weakened strawman) before
+  stating your own opinion — examiners penalize an unbalanced treatment
+  even if your final opinion is well argued.
+- Did you use at least one precise, topic-appropriate collocation from
+  `vocabulary.md` naturally, not inserted awkwardly for effect?

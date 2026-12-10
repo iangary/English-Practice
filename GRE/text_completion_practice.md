@@ -134,3 +134,82 @@ eliminate it entirely.
 9–10/10 = on pace for V165+ · 7–8 = V160-ish · below 7: for every miss,
 write down whether you missed the **vocabulary** or the **logical
 signal** — they require completely different fixes.
+
+---
+
+## Text Completion & Sentence Equivalence — Set 2 (harder tier, Set 1 vocab + Set 2 vocab mixed)
+
+**11 (one blank).** The board's decision was far from ______; it followed
+months of deliberation, three independent audits, and extensive outside
+counsel.
+
+(A) perfunctory (B) propitious (C) bellicose
+
+**12 (two blanks).** The negotiator's reputation for (i)______ made both
+sides suspicious of every concession he offered, since no one could tell
+whether he was (ii)______ or simply buying time.
+
+Blank (i): (A) candor (B) equivocation (C) approbation
+Blank (ii): (A) sincere (B) contumacious (C) ingenuous
+
+**13 (three blanks).** Once considered (i)______, the researcher's early
+theory was gradually (ii)______ by a wave of contradicting data, though a
+small group of defenders remained (iii)______, insisting the core idea
+merely needed refinement rather than rejection.
+
+Blank (i): (A) inchoate (B) authoritative (C) puerile
+Blank (ii): (A) vindicated (B) vitiated (C) placated
+Blank (iii): (A) inveterate (B) ingenuous (C) sycophantic
+
+**14 (one blank).** Rather than confronting the allegations directly, the
+spokesperson offered only an ______ statement that managed to avoid every
+substantive question.
+
+(A) trenchant (B) anodyne (C) exigent
+
+**15.** Despite his reputation for ______ remarks, the critic's review of
+the debut novel was unexpectedly gentle, praising its ambition even while
+noting its flaws.
+
+(A) trenchant (B) obsequious (C) propitious (D) mendacious (E) incisive
+(F) placatory
+
+**16.** The junior associate's ______ agreement with every partner's
+opinion, regardless of merit, eventually cost him the respect he was
+trying to earn.
+
+(A) obsequious (B) sycophantic (C) trenchant (D) exigent (E) inchoate
+(F) bellicose
+
+## Answer Key & Logic Explanations
+
+11. **(A) perfunctory** — "far from ___" negates; "months of
+    deliberation, three audits" directly describes the opposite of a
+    rushed, minimal-effort decision.
+12. **(i) B equivocation, (ii) A sincere** — "suspicious of every
+    concession" and "couldn't tell whether he was ___ or simply buying
+    time" sets up a contrast between genuine sincerity and
+    evasive/ambiguous language, i.e., equivocation.
+13. **(i) B authoritative, (ii) B vitiated, (iii) A inveterate** — "once
+    considered ___" contrasts with "gradually ___ by contradicting data,"
+    so (i) must be positive (authoritative) and (ii) negative (vitiated =
+    undermined/corrupted, fitting "wave of contradicting data" better
+    than "placated," which means soothed, not disproven). "Remained
+    ___, insisting..." describes stubborn persistence despite evidence,
+    matching "inveterate" (long-established, habitual) in this context
+    over "sycophantic" (flattering) or "ingenuous" (naive) — neither of
+    which fits persistent defenders.
+14. **(B) anodyne** — "avoid every substantive question" directly
+    describes an inoffensive, evasive, non-substantive statement.
+15. **(A) trenchant, (E) incisive** — "reputation for ___ remarks"
+    contrasted with "unexpectedly gentle" implies the usual reputation is
+    for sharp, forceful criticism.
+16. **(A) obsequious, (B) sycophantic** — "agreement with every partner's
+    opinion, regardless of merit" directly defines excessive, uncritical
+    flattery/compliance.
+
+### Scoring
+9–10/10 = V165+ pace on the harder tier · 7–8 = solid, keep drilling the
+confusable-pair list in `verbal_vocab.md` · below 7: this set mixes two
+vocab tiers on purpose — note whether your misses were concentrated in
+Set 2 words specifically, which tells you where to focus next.
