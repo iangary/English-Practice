@@ -113,3 +113,121 @@ your misses cluster on "detail" questions (go back and re-read more
 slowly, you're moving too fast) or "inference/function" questions (this
 is a reasoning gap, not a reading-speed gap — drill identifying the
 author's purpose in each paragraph before reading the questions).
+
+---
+
+## Passage 2
+
+**Timer: 8 minutes for this passage and its 6 questions.**
+
+## Passage
+
+Beginning in the early 2010s, psychology underwent what many within the
+field now call a "replication crisis," triggered by large-scale projects
+that attempted to reproduce the results of previously published, often
+highly cited, studies. One prominent effort attempted to replicate 100
+studies from top psychology journals and succeeded in reproducing a
+statistically significant effect in the same direction for only about
+36% of them, a figure far below what researchers had expected given that
+all 100 original studies had themselves cleared the bar for
+publication. The finding was unsettling not because any single failed
+replication proved an original result false, but because it suggested
+that the field's standard practices were systematically generating an
+inflated rate of false positives.
+
+Several interlocking causes have been proposed. One is publication bias:
+journals have historically favored novel, statistically significant
+findings over null results, creating an incentive for researchers to
+keep analyzing data in different ways until something significant
+emerges, a practice now commonly termed "p-hacking" even when done
+without conscious intent to deceive. Another is chronically small sample
+sizes, particularly in subfields using effortful, resource-intensive
+methods such as brain imaging, which leaves individual studies
+statistically underpowered to detect real effects reliably, while
+simultaneously making it more likely that any effect that does reach
+significance is inflated in size or a product of chance.
+
+The field's response has been substantial, if uneven in its adoption.
+Pre-registration, in which researchers publicly commit to their
+hypotheses and analysis plan before collecting data, has become
+increasingly common and is now required by some journals, specifically
+because it closes off the option to decide after the fact which analysis
+to report. Several major journals have also begun accepting
+"registered reports," in which a study's methodology is peer-reviewed
+and conditionally accepted for publication before the results are even
+known, removing the incentive to produce a particular outcome. Critics of
+these reforms note that they are easier to implement in some subfields
+than others, and that pre-registration does not by itself solve the
+problem of underpowered studies, which still requires researchers to
+collect larger, more expensive samples than many funding structures
+currently support.
+
+A further complication, raised by some methodologists, is that a failed
+replication does not always indicate that the original finding was
+false. Psychological effects can be genuinely sensitive to context —
+culture, time period, or subtle variations in how a study is
+administered — such that a result found in one population under one set
+of conditions may not appear in a different population or setting even
+if the original effect was real. Distinguishing a true false positive
+from a context-dependent effect that simply failed to replicate under
+different conditions remains, by most accounts, an unresolved
+methodological challenge rather than a solved one.
+
+## Questions
+
+**7. Main idea:** Which best describes the primary purpose of the
+passage?
+(A) To argue that psychology as a field should no longer be considered
+    a science
+(B) To describe the replication crisis, its proposed causes, and the
+    field's partial, still-contested response to it
+(C) To prove that pre-registration has completely solved the problem of
+    false positives in psychology
+(D) To argue that all published psychology findings before 2010 are false
+
+**8. Detail:** According to the passage, what percentage of the 100
+studies in the replication project reproduced a significant effect in
+the same direction?
+(A) About 10% (B) About 36% (C) About 65% (D) About 100%
+
+**9. Inference:** It can be inferred that p-hacking, as described in the
+passage,
+(A) always involves deliberate, conscious fraud by researchers
+(B) can occur even without any intention to deceive
+(C) is prevented entirely by larger sample sizes alone
+(D) was invented specifically to describe brain imaging research
+
+**10. Function:** Why does the author mention "registered reports," in
+which methodology is reviewed before results are known?
+(A) To describe a reform specifically designed to remove the incentive
+    to produce a particular outcome
+(B) To argue that peer review should be eliminated entirely
+(C) To prove that pre-registration has no remaining critics
+(D) To contradict the earlier claim that publication bias exists
+
+**11. Detail:** According to the final paragraph, what complicates the
+interpretation of a failed replication?
+(A) Failed replications always prove the original finding was fabricated.
+(B) A real effect may be genuinely sensitive to context and fail to
+    appear under different conditions without being false.
+(C) Replication studies are never published in major journals.
+(D) Only brain imaging studies can ever fail to replicate.
+
+**12. Tone/attitude:** The author's overall tone toward the reforms
+described in paragraph 3 is best characterized as
+(A) dismissive, treating the reforms as pointless
+(B) uncritically celebratory, presenting the reforms as a complete
+    solution
+(C) measured, acknowledging genuine progress alongside real, unresolved
+    limitations
+(D) hostile toward the researchers who proposed the reforms
+
+## Answer Key
+
+7. **B** 8. **B** 9. **B** 10. **A** 11. **B** 12. **C**
+
+### Scoring
+6/6 = strong pace for V165+ · 5/6 = solid · 4/6 or below: as with
+Passage 1, sort misses into detail-question slips (slow down) versus
+inference/function misses (drill identifying each paragraph's function —
+setup, complication, response, caveat — before reading the questions).

@@ -27,8 +27,12 @@ Scored 130–170 per section (1-point increments) for Verbal/Quant, 0–6
 
 ## Files here
 
-- `verbal_vocab.md` — high-frequency GRE words, drilled both directions.
-- `text_completion_practice.md` — timed TC/SE-style sets + explanations.
-- `reading_comprehension_practice.md` — one passage + questions + key.
-- `quant_drills.md` — arithmetic/algebra/geometry/data sets, fully worked.
-- `awa_prompts.md` — Issue + Argument prompts, rubric, outline method.
+- `verbal_vocab.md` — high-frequency GRE words, drilled both directions
+  (2 sets, 60 words total).
+- `text_completion_practice.md` — timed TC/SE-style sets + explanations
+  (2 sets).
+- `reading_comprehension_practice.md` — two passages + questions + key.
+- `quant_drills.md` — arithmetic/algebra/geometry/data sets, fully worked
+  (2 sets, 24 questions total).
+- `awa_prompts.md` — Issue + Argument prompts, rubric, outline method
+  (2 batches).

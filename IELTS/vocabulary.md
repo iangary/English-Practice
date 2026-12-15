@@ -59,3 +59,44 @@ Before using a "big" word in a Writing Task 2 essay or Speaking answer,
 ask: *could I define this word correctly if asked?* If not, don't use it —
 a misused advanced word costs you more in Lexical Resource / Grammatical
 Accuracy than a correctly used simple one ever would.
+
+---
+
+## Batch 2: Crime & Law, Media, and Science topics
+
+| Band 6 phrase | Band 8 upgrade | Why it's better |
+|---|---|---|
+| "crime is a big problem" | "rising crime rates pose a serious threat to public safety" | Names the trend and its specific consequence |
+| "the media shows bad things" | "the media often sensationalizes negative events" | Precise verb instead of a vague claim |
+| "science helps people" | "scientific advances have improved quality of life" | States the mechanism/outcome, not just a vague benefit |
+| "punishment should be harsh" | "stricter sentencing may act as a deterrent" | Hedges appropriately — claims a possible effect, not a certainty |
+| "people believe fake news" | "misinformation spreads rapidly through social media" | Names the actual phenomenon with the correct term |
+
+**Crime & Law:** juvenile delinquency, custodial sentence, rehabilitation
+programs, recidivism rate, to deter crime, capital punishment, white-collar
+crime, community service (as a sentence, not just volunteering).
+
+**Media & Advertising:** media bias, sensationalism, censorship,
+subliminal messaging, to shape public opinion, freedom of the press,
+targeted advertising, media literacy.
+
+**Science & Research:** scientific breakthrough, peer-reviewed research,
+empirical evidence, to conduct an experiment, ethical implications,
+funding allocation, genetic engineering, to replicate a study's findings.
+
+## Drill: fill in the blank (cover the answer key below)
+
+1. Critics argue that tabloid journalism relies too heavily on
+   ______ to attract readers.
+2. Repeat offenders with a high ______ rate suggest that prison alone is
+   not an effective deterrent.
+3. Before a treatment is approved, it must pass through rigorous
+   ______ trials.
+4. Governments increasingly regulate ______ advertising aimed at
+   children.
+5. A free press is often described as essential to holding
+   governments to ______.
+
+### Answer key
+1. sensationalism 2. recidivism 3. peer-reviewed (accept "clinical")
+4. targeted 5. account (accept "accountability")

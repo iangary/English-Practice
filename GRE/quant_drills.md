@@ -146,3 +146,121 @@ knowing the method and reliably getting the point under time pressure.
 "careless" (knew the method, slipped on execution — drill verification
 habits) vs. "conceptual" (didn't know the approach — review that specific
 topic) in `PROGRESS_LOG.md`. These need entirely different fixes.
+
+---
+
+# Set 2
+
+**Timer: 21 minutes total, same rules as Set 1 — read every problem
+twice before calculating.**
+
+## Quantitative Comparison
+
+**1.** x and y are integers such that x + y = 10 and x > y.
+
+Quantity A: x
+Quantity B: 6
+
+**2.** Quantity A: The number of distinct prime factors of 60
+Quantity B: The number of distinct prime factors of 90
+
+**3.** A rectangle has a perimeter of 28. Quantity A: The maximum
+possible area of the rectangle. Quantity B: 50.
+
+## Problem Solving
+
+**4.** A recipe requires flour, sugar, and butter in the ratio 5:2:1 by
+weight. If a baker uses 350 grams of flour, how many total grams of all
+three ingredients combined does the recipe require?
+
+**5.** The population of a town increased by 20% in the first year and
+then decreased by 20% in the second year. What was the net percent
+change in population over the two years?
+
+**6.** If (x − 3)(x + 5) = 0 and (x − 3)(x − 7) = 0 must both be
+considered, what is the value of x that satisfies both equations
+simultaneously?
+
+**7.** A train travels from City A to City B, a distance of 240 miles, in
+4 hours. If it had traveled 15 mph faster, how many fewer hours would the
+trip have taken (rounded to the nearest tenth)?
+
+**8.** Six friends want to split a restaurant bill of $138 plus an 18%
+tip on the pre-tip amount, divided equally. How much does each friend
+pay, to the nearest cent?
+
+**9.** In a group of 50 students, every student takes at least one of
+two electives: Art or Music. 32 students take Art and 28 take Music. How
+many students take both?
+
+**10.** A bag contains 4 red, 3 green, and 5 blue marbles. If two marbles
+are drawn at random without replacement, what is the probability that
+both are the same color?
+
+**11.** If the average (arithmetic mean) of 8 numbers is 15, and one of
+the numbers is removed, the average of the remaining 7 numbers is 14,
+what was the value of the number removed?
+
+**12.** A cylindrical tank has a radius of 3 feet and a height of 10
+feet. If water is poured into the tank at a rate of 6 cubic feet per
+minute, how many minutes will it take to fill the tank completely?
+(Use π ≈ 22/7, and express the answer to the nearest whole minute.)
+
+---
+
+## Worked Solutions
+
+**1. Answer: (D).** x + y = 10 with x > y and both integers allows many
+solutions: x=6,y=4 (x=6, equal to B); x=9,y=1 (x=9 > B); x=5.5 isn't
+valid since integers required, but x=5,y=5 fails x>y — try x=5... must
+have x>y so smallest valid gap is x=6,y=4 giving equality, but x=7,y=3
+gives x>6. Since x can equal 6 or exceed it depending on the pair chosen,
+the relationship cannot be determined. (Trap: assuming the "middle"
+split is the only option — integers allow many unequal splits.)
+
+**2. Answer: (C).** 60 = 2²×3×5 → 3 distinct primes (2, 3, 5). 90 =
+2×3²×5 → 3 distinct primes (2, 3, 5). Equal.
+
+**3. Answer: (B).** Perimeter 28 means length + width = 14. Area is
+maximized when the rectangle is a square: 7×7 = 49. Since 49 < 50,
+Quantity B is greater. (Trap: it's easy to stop as soon as you recall
+"a square maximizes area" and assume Quantity A wins — always finish the
+arithmetic and check it against the actual comparison value given.)
+
+**4. Answer: 560 grams.** Ratio 5:2:1 means flour is 5 parts. 350g ÷ 5 =
+70g per part. Total parts = 5+2+1 = 8. Total = 8 × 70 = 560 grams.
+
+**5. Answer: −4%.** Let original population = 100. After +20%: 120.
+After −20% of 120 (not of the original 100): 120 × 0.8 = 96. Net change
+= 96 − 100 = −4, i.e., a 4% decrease. (Trap: +20% then −20% does NOT
+cancel to 0% — the second percentage applies to a different base.)
+
+**6. Answer: x = 3.** The first equation is satisfied by x=3 or x=−5;
+the second is satisfied by x=3 or x=7. The only value satisfying both
+simultaneously is the one common to both solution sets: x=3.
+
+**7. Answer: 0.8 hours fewer.** Original speed = 240/4 = 60 mph. New
+speed = 60+15 = 75 mph. New time = 240/75 = 3.2 hours. Difference =
+4 − 3.2 = 0.8 hours. (Trap: don't round the speed difference's effect
+intuitively — compute the new time exactly, then subtract.)
+
+**8. Answer: $27.14 per person.** Tip = 138 × 0.18 = 24.84. Total =
+138 + 24.84 = 162.84. Per person = 162.84 / 6 = 27.14.
+
+**9. Answer: 10 students.** Art or Music (or both) = all 50 students (since
+everyone takes at least one). 32 + 28 = 60. Both = 60 − 50 = 10.
+
+**10. Answer: 19/66.** Total marbles = 12, total ways to draw 2 = C(12,2)
+= 66. Same color: red pair = C(4,2)=6, green pair = C(3,2)=3, blue pair =
+C(5,2)=10. Total same-color ways = 6+3+10 = 19. Probability = 19/66.
+
+**11. Answer: 22.** Sum of 8 numbers = 8×15 = 120. Sum of remaining 7 =
+7×14 = 98. Removed number = 120 − 98 = 22.
+
+**12. Answer: 47 minutes.** Volume = πr²h ≈ (22/7)(3²)(10) = (22/7)(90) =
+1980/7 ≈ 282.857 cubic feet. Time = 282.857 / 6 ≈ 47.14, rounds to 47
+minutes.
+
+### Scoring
+11–12/12 = Q165+ pace · 9–10 = Q160–164 · below 9: as with Set 1, sort
+misses into careless vs. conceptual in `PROGRESS_LOG.md`.

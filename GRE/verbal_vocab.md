@@ -65,3 +65,70 @@ isolation — it fails you on whether you correctly identified the
 sentence's **logical direction** (same-direction clue vs. contrast clue)
 before you even got to picking the word. Drill the logic in
 `text_completion_practice.md` using these words once you've learned them.
+
+---
+
+# Set 2 (30 words)
+
+Same drill protocol as Set 1: word → meaning, then meaning → word.
+Only mark "known" in `PROGRESS_LOG.md` once both directions are automatic
+on different days.
+
+| Word | Part of speech | Definition | Example sentence |
+|---|---|---|---|
+| Acumen | n. | keen insight; sharp judgment, especially practical | Her business **acumen** turned a failing shop into a regional chain within two years. |
+| Bolster | v. | to support or strengthen | The new data **bolstered** the researcher's original hypothesis. |
+| Chicanery | n. | trickery or deception, especially in legal/political dealings | Voters grew cynical after years of bureaucratic **chicanery**. |
+| Diffident | adj. | shy; lacking self-confidence | His **diffident** manner in meetings masked genuinely sharp ideas. |
+| Equivocate | v. | to speak ambiguously to avoid committing to a position | Pressed for a straight answer, the spokesperson began to **equivocate**. |
+| Exculpate | v. | to clear from blame or guilt | New evidence ultimately **exculpated** the suspect. |
+| Fervent | adj. | intensely passionate or devoted | She remained a **fervent** advocate for the policy despite setbacks. |
+| Gregarious | adj. | fond of company; sociable | His **gregarious** personality made him the obvious choice to host the event. |
+| Harangue | n./v. | a lengthy, aggressive, forceful speech or lecture | The coach's halftime **harangue** left no doubt about his frustration. |
+| Hyperbole | n. | deliberate exaggeration for effect | Calling it "the worst day in human history" was obvious **hyperbole**. |
+| Impetuous | adj. | acting suddenly, without careful thought | His **impetuous** decision to quit cost him a promotion he'd later have won. |
+| Inimical | adj. | harmful or hostile; unfavorable | Extended drought proved **inimical** to the region's agriculture. |
+| Lucid | adj. | clear and easy to understand | Her **lucid** explanation made the complex proof feel almost simple. |
+| Magnanimous | adj. | generous, especially toward a rival or in victory | The champion was **magnanimous** in victory, praising her opponent's skill. |
+| Mollify | v. | to calm or appease anger | The manager tried to **mollify** the angry customer with a refund. |
+| Nebulous | adj. | vague; unclear; cloud-like in lack of definition | The proposal's **nebulous** goals made it hard to evaluate its success. |
+| Obsequious | adj. | excessively eager to please or obey | The **obsequious** assistant agreed with every suggestion the director made. |
+| Perfidy | n. | deceitfulness; betrayal of trust | The treaty's collapse was later blamed on one side's **perfidy**. |
+| Pithy | adj. | concise and forcefully expressive | His **pithy** one-line review was more memorable than the film itself. |
+| Placate | v. | to calm or appease someone's anger | Nothing seemed to **placate** the furious shareholders. |
+| Querulous | adj. | habitually complaining; peevish | The **querulous** tenant called the landlord over every minor issue. |
+| Rancor | n. | bitter, long-lasting resentment | Years after the lawsuit, a quiet **rancor** still lingered between the partners. |
+| Reticent | adj. | reserved; reluctant to speak openly | He stayed **reticent** about his reasons for leaving the company. |
+| Salient | adj. | most noticeable or important | The report's most **salient** finding was buried on the last page. |
+| Spurious | adj. | false or fake, though superficially plausible | The ad made **spurious** claims about the supplement's effects. |
+| Tenacious | adj. | persistent; holding firmly to a course | Her **tenacious** pursuit of the story eventually broke the case open. |
+| Tenuous | adj. | weak; flimsy; barely sufficient | The connection between the two events was, at best, **tenuous**. |
+| Unctuous | adj. | excessively flattering or ingratiating | The salesman's **unctuous** compliments made customers uneasy. |
+| Vindicate | v. | to clear of blame; to justify after doubt | The audit ultimately **vindicated** the accountant's original figures. |
+| Assuage | v. | to ease or lessen a painful feeling | Nothing could **assuage** her guilt over the missed deadline. |
+
+## Drill: fill in the blank (cover the answer key below)
+
+1. His ______ manner in interviews undersold genuinely strong
+   qualifications.
+2. The committee's findings fully ______ the engineer of any
+   responsibility for the failure.
+3. She gave a ______ three-word answer that somehow closed the entire
+   debate.
+4. His ______ pursuit of the grant, despite three rejections, finally
+   paid off on the fourth attempt.
+5. The announcement's ______ language left reporters unsure what had
+   actually been decided.
+
+### Answer key
+1. diffident
+2. exculpated
+3. pithy
+4. tenacious
+5. nebulous
+
+## Why this matters for Text Completion specifically
+
+Same note as Set 1: knowing these words is necessary but not sufficient.
+Practice them inside `text_completion_practice.md`, Set 2, where the
+logical-signal skill is drilled directly alongside the vocabulary.

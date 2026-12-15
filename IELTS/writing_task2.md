@@ -65,6 +65,32 @@ question is still a weak answer).
     their appearance. What are the advantages and disadvantages of this
     trend?
 
+## Prompts — Batch 2 (do one per session, rotate types)
+
+**Opinion (agree/disagree):**
+11. Some people believe that social media has a mostly negative effect
+    on society, while others believe its benefits outweigh its harms. To
+    what extent do you agree or disagree?
+12. It is sometimes argued that celebrities and public figures have a
+    responsibility to be positive role models. To what extent do you
+    agree or disagree?
+
+**Discuss both views:**
+13. Some people think that students should be taught to question and
+    evaluate everything they are taught, while others believe this
+    undermines respect for teachers. Discuss both views and give your
+    opinion.
+
+**Problem/solution:**
+14. In many countries, plastic waste has become a major environmental
+    problem. What are the causes of this problem, and what measures could
+    governments and individuals take to address it?
+
+**Advantages/disadvantages:**
+15. An increasing number of people are choosing to live alone rather than
+    with family or roommates. What are the advantages and disadvantages
+    of this trend?
+
 ## After you write: the honest 10-minute audit
 
 - Underline your thesis in the intro. Can you find it in under 5 seconds?

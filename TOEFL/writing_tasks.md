@@ -87,6 +87,41 @@ doubt on specific claims made in the reading passage.
 
 ---
 
+### Set 3
+
+**Reading passage:**
+
+> Many nutrition experts have recommended that people eat several small
+> meals throughout the day rather than three large ones, arguing this
+> approach offers three key benefits. First, frequent small meals are
+> said to keep blood sugar levels more stable, avoiding the energy spikes
+> and crashes associated with large meals. Second, proponents argue that
+> eating more often boosts metabolism, since digestion itself burns
+> calories each time food is consumed. Third, smaller portions are
+> thought to reduce overeating, since a person is less likely to
+> overindulge when meals are frequent and modest in size.
+
+**Lecture transcript:**
+
+> "Each of these claims sounds intuitive, but the research is far less
+> supportive than popular nutrition advice suggests. On blood sugar:
+> several controlled studies comparing meal frequency found no
+> significant difference in overall blood sugar stability between people
+> eating three meals versus six, as long as total daily carbohydrate
+> intake was held constant — frequency alone wasn't the deciding factor.
+> On metabolism: yes, digestion burns some calories, called the thermic
+> effect of food, but this effect scales with total calories consumed,
+> not with how many separate meals they're divided into — eating 2,000
+> calories across six meals burns essentially the same amount digesting
+> it as eating that same 2,000 calories across three. And on
+> overeating: several studies actually found the opposite pattern — more
+> frequent eating opportunities led some participants to consume *more*
+> total calories per day, not fewer, because each additional meal is
+> another opportunity to misjudge portion size."
+
+**Your task:** Summarize the lecture's points and explain how they cast
+doubt on specific claims made in the reading passage.
+
 ## Task 2: Academic Discussion (10 minutes, ~100 words minimum)
 
 **Protocol:** 10 minutes total, aim for 100–150 words. You must respond
@@ -112,6 +147,31 @@ professor's prompt in your own words.
 **Your task:** Write a response that engages directly with at least one
 specific point Maria or David made (agree, push back, or add a new angle
 tied to what they said), and contributes your own reasoned position.
+
+---
+
+### Additional topic
+
+> **Professor:** This week we're discussing higher education. Some
+> people believe universities should prioritize practical, career-focused
+> skills in their curricula, while others believe a broad liberal arts
+> education better prepares students for an unpredictable job market.
+> Share your view.
+>
+> **Student A (Wei):** I think practical skills matter most — students
+> graduate with real debt, and a curriculum that doesn't connect directly
+> to employable skills feels like a risk they can't always afford to
+> take.
+>
+> **Student B (Priya):** I'd push back a little. The specific tools
+> people learn in school are often outdated within a decade anyway. A
+> broader education that teaches how to learn and reason might actually
+> serve people better across a 40-year career than narrow technical
+> training that one industry shift could make obsolete.
+
+**Your task:** Write a response that engages directly with at least one
+specific point Wei or Priya made, and contributes your own reasoned
+position.
 
 ---
 

@@ -82,6 +82,41 @@ opinion on the topic — critique the *reasoning* as given).
   comparison or the TOEFL induced-demand lecture used controlled
   comparisons to actually test a causal claim?
 
+## Issue Task prompts — Batch 2
+
+**5.** "Governments should place greater emphasis on protecting the
+environment, even when doing so slows economic growth." Write a response
+in which you discuss the extent to which you agree or disagree with the
+statement, and explain your reasoning, considering ways in which the
+statement might or might not hold true.
+
+**6.** "In the modern workplace, collaboration is valued more highly than
+individual achievement." Discuss the extent to which you agree or
+disagree, considering the implications of acting on this statement.
+
+## Argument Task prompt — Batch 2 (bonus flaw-spotting drill, 20 minutes)
+
+> "Last quarter, GreenLeaf Foods switched all of its packaging to a new
+> biodegradable material and saw a 10% increase in sales over the same
+> period the previous year. Clearly, switching to biodegradable packaging
+> is an effective way for food companies to boost sales, and other
+> companies in the industry should adopt the same packaging material
+> immediately."
+
+**What you should identify (self-check after writing):**
+- Correlation vs. causation — were there other factors that quarter
+  (a new product line, a marketing campaign, a competitor's recall) that
+  could also explain the sales increase?
+- Missing comparison — was there a comparable company that did not
+  switch packaging, to serve as a control for the industry-wide sales
+  trend that quarter?
+- Generalizability — one company's result may not transfer to companies
+  with different customer bases, price points, or existing brand
+  reputations around sustainability.
+- Unstated assumption — the argument assumes customers noticed and
+  valued the packaging change specifically, rather than being a
+  coincidental, unrelated factor in the same reporting period.
+
 ## Self-audit after each essay
 
 - Can you point to the exact sentence containing your nuanced thesis?

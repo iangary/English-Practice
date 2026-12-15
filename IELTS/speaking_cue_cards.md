@@ -58,6 +58,51 @@ not just restated claims.
 - Do you think governments should invest more in public transport than
   in roads? Why?
 
+## Batch 2
+
+### Part 1 (intro/familiar topics) — 4–5 minutes
+
+- What kind of music do you enjoy listening to?
+- How often do you cook for yourself?
+- Do you prefer reading books or watching films? Why?
+- Is there a festival or celebration you look forward to each year?
+- Did you have a favorite subject in school?
+
+### Part 2 (cue card) — 1 min prep, 2 min speak
+
+> **Describe a time you helped someone.**
+> You should say:
+> - who you helped
+> - what the situation was
+> - what you did to help
+> and explain how you felt about it afterwards.
+
+> **Describe a place you would like to visit in the future.**
+> You should say:
+> - where it is
+> - how you learned about it
+> - what you would do there
+> and explain why you want to go there.
+
+> **Describe a decision that was difficult to make.**
+> You should say:
+> - what the decision was
+> - what the alternatives were
+> - how you made the final choice
+> and explain whether you think it was the right decision.
+
+### Part 3 (discussion) — 4–5 minutes
+
+Use immediately after a Batch 2 Part 2 card above.
+
+- Do you think people today find it harder to make decisions than in the
+  past? Why or why not?
+- Some people say that helping others is a social obligation, not a
+  choice. Do you agree?
+- How important is tourism to your country's economy?
+- Do you think people rely too much on online reviews when planning a
+  trip?
+
 ## Self-audit after each recording
 
 1. Count filler words ("um," "like," "you know") per minute. Under 3/min

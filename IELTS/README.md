@@ -31,6 +31,10 @@ than it uses rare words placed approximately right.
 ## Files here
 
 - `writing_task2.md` — prompts, rubric, self-grading checklist, timed.
-- `reading_practice_01.md` — one full passage + 13 questions + answer key.
-- `speaking_cue_cards.md` — Part 2 cue cards + Part 3 follow-ups.
-- `vocabulary.md` — academic collocations and band-8 phrasing upgrades.
+- `reading_practice_01.md`, `reading_practice_02.md` — full passages +
+  questions + answer keys. Do them in separate sessions, not back to
+  back — repeated passages the same day just test memory, not reading.
+- `speaking_cue_cards.md` — Part 2 cue cards + Part 3 follow-ups
+  (two batches).
+- `vocabulary.md` — academic collocations and band-8 phrasing upgrades
+  (two batches, by topic).

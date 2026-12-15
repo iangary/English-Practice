@@ -4,6 +4,12 @@ Log every timed drill and every mock here. "I'll remember" is not a
 tracking system. Copy the row template and fill it in immediately after
 each session — scores decay in memory within hours.
 
+**Coach note:** no baseline or drill scores have been logged yet. Per
+`STUDY_PLAN.md`'s Week 0, nothing else in the plan means anything until
+at least one timed baseline section is logged below for each exam.
+Do that before touching the new Set 2 material in `IELTS/`, `TOEFL/`, or
+`GRE/` — otherwise you have no number to measure Set 2 drills against.
+
 ## Baseline (Week 0)
 
 | Date | Exam/Section | Score/Band | Time taken | Notes |

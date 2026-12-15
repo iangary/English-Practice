@@ -31,6 +31,9 @@ IELTS's half-band system, which rewards grinding.
 
 ## Files here
 
-- `writing_tasks.md` — Integrated + Academic Discussion prompts, timed.
-- `reading_practice_01.md` — one passage + 10 questions + answer key.
-- `speaking_tasks.md` — all 4 task types with timing and self-grading.
+- `writing_tasks.md` — Integrated (3 sets) + Academic Discussion
+  (2 topics) prompts, timed.
+- `reading_practice_01.md`, `reading_practice_02.md` — one passage each
+  + 10 questions + answer key.
+- `speaking_tasks.md` — all 4 task types with timing and self-grading,
+  two full batches.

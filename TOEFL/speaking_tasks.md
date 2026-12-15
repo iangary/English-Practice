@@ -88,6 +88,89 @@ specific example from the lecture.
 **Your task:** Using the example of sea otters, explain what a keystone
 species is and why it matters to an ecosystem.
 
+## Batch 2
+
+### Task 1: Independent (15s prep, 45s speak)
+
+- Some people prefer to plan every detail of a vacation in advance;
+  others prefer to travel spontaneously. Which do you prefer and why?
+- Describe a piece of advice someone gave you that turned out to be
+  valuable.
+- Would you rather live in a place with a predictable climate or one
+  with distinct seasons? Explain why.
+
+### Task 2: Integrated — Campus situation (45s prep, 60s speak)
+
+**Reading (45 seconds):**
+
+> **Notice from the Student Union:** Beginning next semester, the campus
+> cafeteria will stop offering disposable to-go containers and will
+> instead require students to bring reusable containers or purchase one
+> from the cafeteria. The university states this change is intended to
+> reduce the volume of single-use plastic waste generated on campus each
+> year.
+
+**Listening (simulated conversation, read once):**
+
+> **Student 1:** "I actually think this is a good move, honestly. I
+> always felt a little guilty throwing away a plastic container every
+> single day, and now I'll just keep one in my bag."
+> **Student 2:** "I get the environmental logic, but what about students
+> who forget their container or are rushing between classes? It seems
+> like it could create long lines at the one spot selling replacement
+> containers."
+
+**Your task:** Summarize the student's opinion about the university's
+announcement and the reasons he/she gives for holding that opinion.
+
+### Task 3: Integrated — Academic (50s prep, 60s speak)
+
+**Reading (45 seconds):**
+
+> **The sunk cost fallacy** is the tendency to continue investing time,
+> money, or effort into a decision based on what has already been
+> invested, rather than on a rational evaluation of future costs and
+> benefits. Economically, past investments that cannot be recovered
+> should not influence future decisions, yet people frequently act as if
+> they should.
+
+**Listening (simulated lecture excerpt, read once):**
+
+> "Here's a case that comes up constantly in business. A company spends
+> two years and a large budget developing a new product. Partway through
+> year two, market research clearly shows the product won't be
+> profitable — competitors have already captured the market with
+> something better and cheaper. Rationally, the company should stop
+> immediately and cut its losses. But in case after case, executives
+> instead say something like, 'We've already invested so much, we can't
+> just walk away now,' and they pour in even more money trying to salvage
+> a project the market has already rejected. The irony is that the
+> money already spent is gone either way — continuing doesn't get it
+> back, it just risks losing more."
+
+**Your task:** Explain the concept of the sunk cost fallacy using the
+specific example from the lecture.
+
+### Task 4: Integrated — Academic, listening only (20s prep, 60s speak)
+
+**Listening (simulated lecture excerpt, read once):**
+
+> "Mimicry in nature isn't just one strategy — it's at least two
+> distinct ones. In Batesian mimicry, a harmless species evolves to
+> resemble a dangerous or unpalatable one, gaining protection from
+> predators without actually having any defense itself. The venomous
+> coral snake and the harmless scarlet kingsnake, which share strikingly
+> similar banded coloring, are a textbook example — predators that have
+> learned to avoid the coral snake's pattern avoid the kingsnake too,
+> even though the kingsnake poses no threat at all. In Müllerian
+> mimicry, by contrast, two or more species that are *each* genuinely
+> dangerous or unpalatable evolve to resemble one another, which
+> reinforces a single warning signal predators learn faster, benefiting
+> every species involved rather than one species exploiting another."
+
+**Your task:** Using the examples given, explain the difference between
+Batesian and Müllerian mimicry.
+
 ## Self-audit after each recording
 
 - Did you organize your answer with a clear structure (main point first,
