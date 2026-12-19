@@ -58,6 +58,44 @@ both directions in under 3 seconds each, twice in a row, on different days.
 4. mitigate
 5. recalcitrant
 
+## Set 2 (30 words) — drill after Set 1 is at "known" status
+
+Same protocol: word → meaning, then meaning → word, under 3 seconds each,
+twice in a row on different days before marking "known."
+
+| Word | Part of speech | Definition | Example sentence |
+|---|---|---|---|
+| Acrimonious | adj. | bitter and angry in tone | The merger talks collapsed after an **acrimonious** dispute over valuation. |
+| Bellicose | adj. | eager to fight; aggressively hostile | The general's **bellicose** rhetoric alarmed even his own allies. |
+| Circumspect | adj. | cautious; unwilling to take risks | She remained **circumspect** about the deal until every clause was reviewed. |
+| Diffident | adj. | lacking confidence; shy | His **diffident** manner in meetings masked genuinely sharp analysis. |
+| Equivocate | v. | to use ambiguous language to avoid committing | The spokesperson **equivocated** rather than confirm or deny the report. |
+| Furtive | adj. | done secretly or slyly | He cast a **furtive** glance at his phone during the ceremony. |
+| Gregarious | adj. | sociable; fond of company | A naturally **gregarious** host, she made every guest feel included. |
+| Harangue | n./v. | a long, aggressive lecture or scolding | The coach's postgame **harangue** lasted longer than the game itself. |
+| Impetuous | adj. | acting quickly without thought | His **impetuous** decision to quit cost him the severance he'd earned. |
+| Judicious | adj. | having or showing good judgment | A **judicious** editor cuts the paragraph the writer is proudest of. |
+| Lethargic | adj. | sluggish; lacking energy | The humid afternoon left the whole office feeling **lethargic**. |
+| Magnanimous | adj. | generous, especially toward a rival | The champion was **magnanimous** in victory, praising her opponent's resilience. |
+| Nebulous | adj. | vague; unclear; cloud-like | The proposal's **nebulous** goals made it impossible to measure success. |
+| Obstinate | adj. | stubbornly refusing to change one's mind | The **obstinate** patient ignored every piece of medical advice. |
+| Placate | v. | to calm or appease someone's anger | Management offered a refund to **placate** the furious customers. |
+| Querulous | adj. | complaining in a whining manner | The **querulous** tenant called the landlord over every minor noise. |
+| Reticent | adj. | reserved; reluctant to share thoughts | He stayed **reticent** about his plans until the contract was signed. |
+| Sagacious | adj. | showing keen judgment; wise | Her **sagacious** advice saved the company from a costly misstep. |
+| Torpid | adj. | mentally or physically inactive; sluggish | The bears grew **torpid** as winter set in. |
+| Untenable | adj. | not able to be defended or maintained | Once the data leaked, his position became **untenable**. |
+| Vindicate | v. | to clear of blame; to justify | New evidence eventually **vindicated** the engineer who had raised the alarm. |
+| Wary | adj. | cautious of danger or trouble | Investors grew **wary** after the second earnings miss in a row. |
+| Xenial | adj. | relating to hospitality, especially to guests/strangers | The village was known for its **xenial** welcome of visiting traders. |
+| Yoke | v. | to link or join together, often restrictively | The two proposals were **yoked** together, so neither could pass alone. |
+| Zenith | n. | the highest point; peak | The empire reached its **zenith** before fracturing within a generation. |
+| Ascetic | adj./n. | practicing strict self-denial | The monk's **ascetic** lifestyle left no room for comfort or excess. |
+| Belie | v. | to give a false impression of | His calm tone **belied** how nervous he actually was. |
+| Castigate | v. | to criticize severely | The report **castigated** the agency for ignoring repeated warnings. |
+| Decorous | adj. | polite and respectable; in good taste | Even at the heated hearing, she kept her remarks **decorous**. |
+| Exculpate | v. | to clear from blame | The confession **exculpated** the man who had been wrongly convicted. |
+
 ## Why this matters for Text Completion specifically
 
 GRE Text Completion rarely fails you on "do you know this word" in
