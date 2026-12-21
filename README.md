@@ -1,5 +1,8 @@
 # English-Practice
 
+> **Start here if you're returning after a gap:** read `RESET.md` first.
+> It's dated and will tell you bluntly whether you're on track or not.
+
 An intensive, self-paced training ground for three high-stakes English exams:
 **IELTS**, **TOEFL iBT**, and the **GRE** (verbal + quant + AWA).
 
