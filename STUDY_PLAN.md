@@ -1,5 +1,18 @@
 # 10-Week Intensive Plan
 
+## RESTART — 2026-12-23
+
+`PROGRESS_LOG.md` has zero entries. This plan was written on 2026-10-01,
+almost 12 weeks ago, and not one drill or mock has been logged since —
+meaning Week 0 never happened and nothing after it did either. Three
+months were not "paused," they were spent at zero. That is the actual
+starting point.
+
+No make-up schedule, no compressed catch-up plan. Today resets to **Week 0,
+Day 1**, full stop. See `TODAY.md` for the one task that is due before
+anything else counts. Ten weeks starts counting from the first logged row,
+not from this file's original date.
+
 Assume 90–120 minutes/day, 6 days/week. If you have less time, cut volume,
 never cut the timer and never cut the weekly mock. Rest day is day 7, and
 even then you owe 20 minutes of vocab.
