@@ -130,3 +130,82 @@ tied to what they said), and contributes your own reasoned position.
 
 Log your self-estimated score (0–30 equivalent) and the single biggest
 gap in `PROGRESS_LOG.md`.
+
+---
+
+## Hard Mode Supplement
+
+### Set 3 (Integrated Writing)
+
+**Reading passage:**
+
+> Proponents of "vertical farming" — growing crops in stacked, indoor,
+> climate-controlled layers rather than traditional outdoor fields —
+> argue it offers three key advantages over conventional agriculture.
+> First, vertical farms use a fraction of the water of outdoor farming,
+> since water is recirculated in a closed system rather than lost to
+> evaporation and runoff. Second, year-round climate control allows
+> continuous production regardless of season or weather, increasing
+> total annual yield per square foot of land used. Third, situating
+> farms within or near cities drastically reduces the distance food must
+> travel to reach consumers, cutting transportation-related emissions
+> and spoilage.
+
+**Lecture transcript (read once):**
+
+> "These claims hold up less well once you account for the full picture.
+> First, yes, water use per plant drops, but the energy required to
+> replace natural sunlight with grow lights, and to power climate
+> control around the clock, is enormous — several independent
+> analyses have found that the carbon footprint from that electricity
+> use, in regions still reliant on fossil-fuel power, can exceed the
+> emissions saved from reduced water use and transport combined. Second,
+> continuous year-round production sounds efficient, but it has so far
+> proven economically viable mainly for a narrow range of crops — mostly
+> leafy greens and herbs — that are fast-growing and lightweight; staple
+> crops like wheat, rice, and corn, which make up the bulk of global
+> caloric needs, remain commercially unviable to grow this way at any
+> meaningful scale. Third, the transportation savings assume the farm is
+> actually sited near dense population centers, but real estate costs in
+> cities have pushed many commercial vertical farms to suburban or
+> exurban locations specifically to lower land costs — which quietly
+> erodes much of the claimed transportation advantage."
+
+**Your task:** Summarize the lecture's points and explain how they cast
+doubt on specific claims made in the reading passage.
+
+### Harder Academic Discussion prompt
+
+> **Professor:** This week we're discussing whether standardized
+> testing should play a major role in university admissions. Share your
+> view, and respond to at least one classmate's point.
+>
+> **Student A (Priya):** I think standardized tests are actually more
+> fair than they get credit for — they're the same test for every
+> applicant, unlike grades, which can vary enormously in difficulty
+> between different schools.
+>
+> **Student B (Marcus):** I'd push back on that. The tests may be
+> identical, but access to test preparation resources isn't, so "the
+> same test" doesn't mean "the same starting conditions" for every
+> student taking it.
+
+**Your task:** Write a response (10 minutes, 100–150 words) that engages
+directly with at least one specific point Priya or Marcus made, and
+contributes your own reasoned position — don't just restate the
+professor's prompt.
+
+### Hard-mode self-audit
+
+- Integrated: this lecture challenges all three reading claims with a
+  *different type* of counter-evidence each time (cost/emissions
+  tradeoff, scope limitation, practical siting reality) — did your essay
+  distinguish these three distinct mechanisms, or did it blur them into
+  one generic "the lecture disagrees" summary?
+- Discussion: Priya and Marcus are responding to different aspects of
+  fairness (identical test vs. identical preparation access) — did you
+  identify which aspect you're actually engaging with, or did you
+  conflate the two?
+
+Log your self-estimated score (0–30 equivalent) and the single biggest
+gap in `PROGRESS_LOG.md`.

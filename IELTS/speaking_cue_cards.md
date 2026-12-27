@@ -72,3 +72,52 @@ not just restated claims.
    the whole score down more than people expect.
 
 Log scores and the single biggest issue in `PROGRESS_LOG.md`.
+
+---
+
+## Hard Mode Supplement — abstract Part 2 cards + harder Part 3
+
+Concrete cards ("a skill," "a piece of technology") let you lean on
+memorized stories. These cards force you to generate content live,
+which is closer to what actually happens when a real examiner picks an
+unfamiliar topic.
+
+> **Describe a time you had to change your opinion about something.**
+> You should say:
+> - what the opinion was
+> - what made you change it
+> - how long the change took
+> and explain how you feel about the issue now.
+
+> **Describe a rule (at school, work, or in society) that you disagree with.**
+> You should say:
+> - what the rule is
+> - why it exists
+> - what you would change about it
+> and explain how it affects people in practice.
+
+### Harder Part 3 (abstract, requires a justified position, not a restated fact)
+
+- Do you think people are generally too quick or too slow to change
+  their opinions? Why?
+- Some argue that rules should always be applied equally to everyone,
+  while others think context should be considered. Which do you agree
+  with?
+- Is it more important for a rule to be fair or for it to be easy to
+  enforce? Can you think of an example where these conflict?
+- How do you think social media has changed how quickly people change
+  their opinions, compared to a generation ago?
+
+### Hard-mode self-audit
+
+- For the abstract cards: did you run out of concrete detail before 2
+  minutes, forcing you to repeat your main point in different words?
+  That's the signature failure mode at this tier — before recording
+  again, spend the 1-minute prep time specifically generating one real
+  or invented *example*, not just an opinion.
+- For Part 3: did you take a side and defend it, or did you hedge with
+  "it depends on the situation" without naming the situation? Examiners
+  at Band 7+ are listening for a position you can actually justify, not
+  diplomatic neutrality.
+
+Log scores and the single biggest issue in `PROGRESS_LOG.md`.

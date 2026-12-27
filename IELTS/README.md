@@ -31,6 +31,11 @@ than it uses rare words placed approximately right.
 ## Files here
 
 - `writing_task2.md` — prompts, rubric, self-grading checklist, timed.
+  Includes a Hard Mode Supplement with nuanced, double-barreled prompts.
 - `reading_practice_01.md` — one full passage + 13 questions + answer key.
-- `speaking_cue_cards.md` — Part 2 cue cards + Part 3 follow-ups.
+- `reading_practice_02.md` — harder passage (denser True/False/Not Given
+  traps on quantifiers) + 13 questions + answer key.
+- `speaking_cue_cards.md` — Part 2 cue cards + Part 3 follow-ups. Includes
+  a Hard Mode Supplement with abstract cards that can't be answered from
+  a memorized story.
 - `vocabulary.md` — academic collocations and band-8 phrasing upgrades.

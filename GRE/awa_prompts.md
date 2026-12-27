@@ -93,3 +93,36 @@ opinion on the topic — critique the *reasoning* as given).
 
 Log a self-estimated 0–6 score and your single biggest gap in
 `PROGRESS_LOG.md`.
+
+---
+
+## Issue Task prompts, Set 2 (harder — abstract, no easy default position)
+
+These are deliberately harder to take a clean side on than Set 1. If you
+find yourself reaching for a generic "it depends" without naming the
+actual conditions, that's the failure mode this set is built to expose.
+
+**5.** "Progress is impossible without disagreement; a society that
+discourages dissent cannot improve itself." Write a response in which
+you discuss the extent to which you agree or disagree with the
+statement, and explain your reasoning, considering ways in which the
+statement might or might not hold true.
+
+**6.** "The widespread availability of information has made people less,
+not more, capable of independent thought, because it is now easier to
+find support for an existing belief than to encounter a genuine
+challenge to it." Discuss the extent to which you agree or disagree,
+considering the implications of acting on this statement.
+
+### 5-minute harder-set checklist (use before outlining)
+
+Before you write your thesis sentence, write down one *specific,
+realistic scenario* where the statement is clearly true and one where it
+is clearly false. If you can't generate both within 2 minutes, you don't
+yet have a nuanced position — you have a hunch. Keep searching for the
+contrasting scenario before you start the 10-minute outline method above;
+skipping this step is what produces a flat "I agree because X, Y, Z"
+essay that reads as a 4.0 regardless of sentence-level polish.
+
+Log a self-estimated 0–6 score and your single biggest gap in
+`PROGRESS_LOG.md`.

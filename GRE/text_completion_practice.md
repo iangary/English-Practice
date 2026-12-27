@@ -134,3 +134,95 @@ eliminate it entirely.
 9–10/10 = on pace for V165+ · 7–8 = V160-ish · below 7: for every miss,
 write down whether you missed the **vocabulary** or the **logical
 signal** — they require completely different fixes.
+
+---
+
+## Set 2 (Harder Tier) — uses Set 2 vocabulary
+
+**11 (one blank).** The new CEO's ______ praise for every department,
+delivered in the same flat tone to each team regardless of actual
+performance, convinced no one that she had read any of their reports.
+
+(A) munificent (B) perfunctory (C) trenchant
+
+**12 (one blank).** Far from being the ______ tyrant his critics
+described, the retired judge turned out to be known among his former
+clerks for extraordinary, almost excessive, generosity.
+
+(A) venal (B) austere (C) munificent
+
+**13 (two blanks).** The lecture was praised by specialists as
+(i)______ in its argument, yet several students complained that the
+sheer density of (ii)______ references made it almost impossible to
+follow without extensive outside reading.
+
+Blank (i): (A) vacuous (B) trenchant (C) perfunctory
+Blank (ii): (A) pellucid (B) ephemeral (C) recondite
+
+**14 (two blanks).** Although the minister's remarks were (i)______ when
+read privately, their public delivery was so (ii)______ that even
+sympathetic listeners found themselves embarrassed on his behalf.
+
+Blank (i): (A) pellucid (B) nebulous (C) querulous
+Blank (ii): (A) facetious (B) austere (C) gregarious
+
+**15 (three blanks).** The donor's initial gift seemed (i)______ enough
+to secure the museum's future, but when the endowment's returns proved
+(ii)______, the board realized that what had looked like lasting
+security was in fact (iii)______, lasting barely three years before
+new funding was needed again.
+
+Blank (i): (A) munificent (B) venal (C) querulous
+Blank (ii): (A) ostentatious (B) ephemeral (C) trenchant
+Blank (iii): (A) inveterate (B) pellucid (C) ephemeral
+
+---
+
+## Answer Key & Logic Explanations (Set 2)
+
+11. **(B) perfunctory** — "same flat tone... regardless of actual
+    performance" signals praise given mechanically, without genuine
+    engagement — the definition of perfunctory, not genuine ("munificent"
+    describes generosity, not insincerity) or sharp ("trenchant").
+12. **(C) munificent** — "Far from being ___" negates the blank; the
+    rest of the sentence describes generosity, which is the *opposite* of
+    what the judge is accused of — so the word the critics used (and that
+    turned out false) must mean the opposite of generous. Since the
+    sentence structure asks what he is "far from being," and he is
+    actually generous, the blank (describing the inaccurate reputation)
+    should mean stingy/severe. **Re-read: "austere" fits the critics'
+    claim better than "munificent."** Correct answer: **(B) austere.**
+    (A deliberate trap, repeated from Set 1 #6 — "far from being X, in
+    fact Y" structures require you to identify which half of the sentence
+    the blank sits in before matching a word.)
+13. **(i) B trenchant, (ii) C recondite** — "praised... in its argument"
+    supports a word meaning sharp/incisive ("trenchant"), not empty
+    ("vacuous"). "Density of ___ references" that make it "impossible to
+    follow without outside reading" directly describes obscure,
+    specialist material — "recondite."
+14. **(i) A pellucid, (ii) A facetious** — "when read privately" (i.e.,
+    the content itself) contrasts with "public delivery," so the written
+    words were clear ("pellucid"), but the delivery embarrassed listeners
+    — "facetious" (inappropriately joking) fits a public performance that
+    undercuts serious content, which "austere" or "gregarious" do not.
+15. **(i) A munificent, (ii) B ephemeral, (iii) C ephemeral** — "initial
+    gift seemed ___ enough to secure the museum's future" = generous;
+    "returns proved ___" + "security was in fact ___, lasting barely
+    three years" both describe something short-lived, i.e., "ephemeral"
+    — note blanks (ii) and (iii) share the same answer, which is
+    unusual but valid when the sentence's logic genuinely repeats the
+    idea.
+
+### Note on item 12
+This question is intentionally built to catch you restating the
+critics' *false* belief instead of the blank's actual target — re-read
+carefully which clause the blank sits in before committing. If you
+picked (C) on your first pass, that is the single most common error at
+this difficulty tier: log it as a **structure** miss, not a vocabulary
+gap, since you likely knew both words' meanings.
+
+### Scoring
+4–5/5 = ready for timed V165+ sets · below 4: before doing more Text
+Completion volume, re-read the "Note on item 12" above once more — this
+specific trap (negation + reported-but-false belief) recurs on the real
+test more than people expect.

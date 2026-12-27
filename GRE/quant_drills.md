@@ -146,3 +146,157 @@ knowing the method and reliably getting the point under time pressure.
 "careless" (knew the method, slipped on execution — drill verification
 habits) vs. "conceptual" (didn't know the approach — review that specific
 topic) in `PROGRESS_LOG.md`. These need entirely different fixes.
+
+---
+
+# GRE Quant — Drill Set 2 (Harder Tier)
+
+**Timer: 1:30/question average — 18 minutes for this set of 12. This is
+tighter than Set 1 on purpose: Q165+ requires finishing with time to
+spot-check, not finishing exactly at the buzzer.**
+
+## Quantitative Comparison
+
+**1.** x and y are positive integers and x/y = 0.375.
+
+Quantity A: The smallest possible value of x + y
+Quantity B: 11
+
+**2.** Set T consists of 7 consecutive even integers. The median of T is 20.
+
+Quantity A: The standard deviation of T
+Quantity B: The standard deviation of {18, 20, 22}
+
+**3.** n is a positive integer greater than 1.
+
+Quantity A: (n!)²
+Quantity B: (n²)!
+
+## Problem Solving
+
+**4.** A committee of 4 people must be chosen from a group of 6 men and 5
+women. What is the probability that the committee contains exactly 2 men
+and 2 women?
+
+**5.** Machine A can complete a job in 6 hours working alone. Machine B
+can complete the same job in 10 hours working alone. If Machine A works
+alone for 2 hours before Machine B joins it, how many additional hours
+will it take both machines working together to finish the job?
+
+**6.** A sequence is defined by a₁ = 3 and aₙ = 2aₙ₋₁ − 1 for n > 1. What
+is a₅?
+
+**7.** The table below shows annual revenue (in $ millions) for a company:
+
+| Year | Revenue |
+|---|---|
+| 2021 | 40 |
+| 2022 | 50 |
+| 2023 | 60 |
+| 2024 | 75 |
+
+What was the percent increase in revenue from 2022 to 2024?
+
+**8.** If x² − 6x + k = 0 has exactly one real solution, what is the
+value of k?
+
+**9.** A box contains only triangular and square tiles. There are 50
+tiles total with 164 total edges. How many triangular tiles are there?
+
+**10.** What is the greatest value of n for which 3ⁿ is a factor of
+18¹⁰?
+
+**11.** Rectangle ABCD has a diagonal of length 13 and a width of 5.
+A second rectangle is similar to ABCD with a diagonal of length 39. What
+is the area of the second rectangle?
+
+**12.** A data set of 9 distinct integers has a median of 15. If the
+largest value is removed, the median of the remaining 8 integers is 14.
+Which of the following must be true? Indicate all that apply:
+(A) The removed value was greater than 15
+(B) At least four of the remaining values are less than 15
+(C) The mean of the data set decreased when the value was removed
+
+---
+
+## Worked Solutions
+
+**1. Answer: (C).** x/y = 0.375 = 3/8, so x:y = 3:8 in lowest terms. The
+smallest positive integer pair with this ratio is x=3, y=8 (any other
+valid pair is a multiple of this one, e.g. 6:16, giving a larger sum), so
+the smallest possible x+y is 3+8=11 — equal to Quantity B. (Trap: it's
+tempting to assume a variable quantity described as "smallest possible"
+must come out less than a fixed number — check the actual arithmetic
+before assuming the comparison's direction.)
+
+**2. Answer: (A).** T = {14,16,18,20,22,24,26} (7 consecutive evens
+centered on 20) — much more spread out than {18,20,22}, so its standard
+deviation is larger. Quantity A > Quantity B.
+
+**3. Answer: (B).** Test n=2: (2!)²=4, (2²)!=4!=24. Already B > A, and
+the gap only widens as n grows since (n²)! multiplies many more terms
+than squaring n!. Quantity B is greater for all valid n.
+
+**4. Answer: 10/21.** Ways to choose 2 men from 6: C(6,2)=15. Ways to
+choose 2 women from 5: C(5,2)=10. Favorable = 15×10=150. Total ways to
+choose any 4 from 11: C(11,4)=330. Probability = 150/330 = 15/33 = 10/21.
+
+**5. Answer: 2.5 hours.** Machine A's rate = 1/6 job/hr, B's rate = 1/10
+job/hr. After A works alone 2 hours: completed = 2/6 = 1/3. Remaining =
+2/3. Combined rate = 1/6+1/10 = 5/30+3/30 = 8/30 = 4/15 job/hr. Time =
+(2/3)/(4/15) = (2/3)×(15/4) = 30/12 = 2.5 hours.
+
+**6. Answer: 33.** a₁=3. a₂=2(3)−1=5. a₃=2(5)−1=9. a₄=2(9)−1=17.
+a₅=2(17)−1=33.
+
+**7. Answer: 50%.** (75−50)/50 = 25/50 = 0.50 = 50%. (Trap: using 2021 as
+the base, or computing the total increase 2021→2024, answers a different
+question than the one asked — read which two years are being compared.)
+
+**8. Answer: k = 9.** Exactly one real solution means the discriminant
+is 0: b²−4ac=0 → (−6)²−4(1)(k)=0 → 36−4k=0 → k=9. (Equivalent check:
+x²−6x+9=(x−3)², a perfect square with one repeated root.)
+
+**9. Answer: 36 triangular tiles.** Let t = triangles (3 edges each), s =
+squares (4 edges each). t+s=50 and 3t+4s=164. From the first equation,
+s=50−t. Substitute: 3t+4(50−t)=164 → 3t+200−4t=164 → −t=−36 → t=36.
+Check: 36 triangles + 14 squares = 50 ✓; 3(36)+4(14)=108+56=164 ✓. (Trap:
+it's easy to solve correctly and then report the *other* variable, s=14,
+instead of the one asked for — always re-read which quantity the
+question wants before writing your final answer.)
+
+**10. Answer: n = 20.** 18 = 2×3², so 18¹⁰ = 2¹⁰×3²⁰. The greatest power
+of 3 dividing this is 3²⁰, so n=20.
+
+**11. Answer: 540.** Original rectangle: diagonal 13, width 5, so by the
+Pythagorean theorem the length = √(13²−5²) = √(169−25) = √144 = 12.
+Original area = 5×12 = 60. The second rectangle is similar with a
+diagonal 3× as long (39/13=3), so every linear dimension scales by 3,
+meaning area scales by 3²=9. New area = 60×9 = 540.
+
+**12. Answer: (A) and (B) only.** The original median (15) is the middle
+value of 9 sorted numbers (5th position). Removing the largest value
+necessarily removes a value that was at or above the median position,
+confirming (A) — the removed value, being the maximum, was indeed
+greater than 15. After removal, 8 values remain and the new median (14)
+is the average of the 4th and 5th values, meaning at least 4 of the 8
+remaining values are ≤14 <15, confirming (B). (C) is not necessarily
+true: removing the single largest value from a data set can either
+raise, lower, or (in an edge case) leave the mean unchanged relative to
+the rest, depending on how far above the mean that largest value sat
+relative to the new mean — it is not guaranteed to decrease just because
+a large value was removed if the remaining values' own average shifts;
+treat (C) as unprovable from the given information alone.
+
+### Habit to keep
+Note how many of these you got "arithmetically right but answered the
+wrong quantity" (see #9) or misjudged a comparison's direction (see #1)
+versus genuinely didn't know how to start. The former is a
+reading-under-pressure problem — practice stating out loud what the
+final answer represents before you circle it.
+
+### Scoring
+11–12/12 at this tier = genuinely Q168+ pace · 8–10 = Q163–167 ·
+below 8: this tier is intentionally harder than Set 1 — don't panic, but
+do re-run Set 1 at full speed before returning here to confirm the gap
+is about difficulty, not a regression.

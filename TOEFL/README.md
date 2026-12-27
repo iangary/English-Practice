@@ -32,5 +32,9 @@ IELTS's half-band system, which rewards grinding.
 ## Files here
 
 - `writing_tasks.md` — Integrated + Academic Discussion prompts, timed.
+  Includes a Hard Mode Supplement (Set 3 + a harder discussion prompt).
 - `reading_practice_01.md` — one passage + 10 questions + answer key.
+- `reading_practice_02.md` — harder passage requiring synthesis across
+  paragraphs, not single-sentence lookups + 10 questions + answer key.
 - `speaking_tasks.md` — all 4 task types with timing and self-grading.
+  Includes a Hard Mode Supplement with harder Task 1/Task 3 prompts.

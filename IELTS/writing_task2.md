@@ -77,3 +77,53 @@ question is still a weak answer).
   summarize your actual argument, or just restate the question?
 
 Log the band estimate and the single biggest flaw in `PROGRESS_LOG.md`.
+
+---
+
+## Hard Mode Supplement — nuanced/double-barreled prompts
+
+These prompts resist a flat "agree" or "disagree" and often ask two
+things at once. A Band 6 answer picks one easy half and ignores the
+other; a Band 8 answer visibly addresses both.
+
+**11.** Some people believe that the increasing use of artificial
+intelligence in workplaces will create more jobs than it destroys.
+Others believe the opposite. Discuss both views and give your own
+opinion, addressing what would need to be true for each outcome to occur.
+
+**12.** It is often argued that international tourism benefits local
+economies, but critics claim it damages the culture and environment of
+the destinations involved. To what extent do you agree with the
+critics, and what conditions, if any, would change your view?
+
+**13.** Some people think that success in life is primarily determined
+by factors outside an individual's control, such as family background,
+while others believe personal effort is the decisive factor. Discuss
+both views and give your own opinion.
+
+**14.** In some countries, employees are legally required to be
+reachable by their employer outside of normal working hours. To what
+extent do you think this is a positive or negative development, and
+under what circumstances might your answer change?
+
+**15.** Many governments invest heavily in space exploration programs
+despite pressing problems on Earth, such as poverty and disease. To
+what extent do you agree that this spending is justified?
+
+### Hard-mode self-audit (in addition to the standard rubric above)
+
+- For prompts phrased as two questions (e.g., #8 and #9 of the original
+  set, or #11 and #14 here), underline the sentence where you answer
+  the *second* part specifically. If you can't find it, you've answered
+  half the question — this caps Task Response at Band 6 regardless of
+  how well the first half is argued.
+- For prompts asking "under what conditions might your view change"
+  (#12, #14), check that you actually named a condition, not just
+  restated your position more strongly. "It depends on the situation"
+  without naming the situation is not a developed answer.
+- Time yourself at 35 minutes instead of 40 for this set once you're
+  consistently hitting Band 7+ on the standard prompts — cutting
+  planning time further, not writing time, is what separates a 7 from
+  an 8 at this stage.
+
+Log the band estimate and the single biggest flaw in `PROGRESS_LOG.md`.

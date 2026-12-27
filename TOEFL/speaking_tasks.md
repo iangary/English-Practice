@@ -103,3 +103,67 @@ species is and why it matters to an ecosystem.
 
 Log a self-estimated 0–4 score per task (TOEFL Speaking's internal
 rubric scale) and your biggest gap in `PROGRESS_LOG.md`.
+
+---
+
+## Hard Mode Supplement
+
+### Task 1: Independent, harder prompts (15s prep, 45s speak)
+
+These trade the "which do you prefer" framing for prompts requiring you
+to defend a less obvious position — pick the harder side on purpose at
+least once per session.
+
+- Some people believe universities should require students to take
+  courses outside their major; others believe students should focus
+  entirely on their chosen field. Which do you support, and why?
+- Describe a change you would make to your hometown or city, and
+  explain why it is needed.
+- Would you rather have a job with a high salary but little free time,
+  or a lower salary with significantly more free time? Explain why.
+
+### Task 3: Integrated — Academic, harder (50s prep, 60s speak)
+
+**Reading (45 seconds):**
+
+> **Survivorship bias** is a logical error that occurs when conclusions
+> are drawn only from entities that "survived" a selection process while
+> overlooking those that did not, typically because the ones that failed
+> to survive are no longer available to study, leading to systematically
+> overoptimistic or distorted conclusions.
+
+**Listening (simulated lecture excerpt, read once):**
+
+> "The classic illustration comes from World War Two. Military
+> researchers examined returning bomber planes and found that bullet
+> holes clustered heavily on the wings and tail, so the initial
+> recommendation was to add armor exactly to those areas. A statistician
+> named Abraham Wald pointed out the flaw: the planes being studied were
+> the ones that survived and made it back. Planes hit in other areas —
+> particularly the engines — were the ones that got shot down and never
+> returned for anyone to examine. So the sections with the fewest
+> visible bullet holes on returning planes weren't the safest to hit —
+> they were the areas where a hit was most likely to be fatal, which is
+> exactly why those planes never made it back to be inspected at all.
+> The armor needed to go where the surviving planes showed the least
+> damage, not the most."
+
+**Your task:** Explain the concept of survivorship bias using the
+specific example from the lecture.
+
+### Hard-mode self-audit
+
+- Task 1: for the harder prompts, did you pick a side quickly (under 5
+  seconds of the 15s prep) and spend the rest of prep time generating a
+  specific reason, or did you spend prep time still deciding your
+  position? Indecision here is the single biggest cause of a weak,
+  front-loaded "well, it really depends" opening.
+- Task 3: the Wald example requires explaining *why* the obvious
+  conclusion (armor the bullet holes) was backward — did your response
+  state the counterintuitive reversal explicitly, or did it just
+  describe where the bullet holes were without explaining the logical
+  error itself? Describing the example without the underlying principle
+  scores lower even if delivery is excellent.
+
+Log a self-estimated 0–4 score per task (TOEFL Speaking's internal
+rubric scale) and your biggest gap in `PROGRESS_LOG.md`.
