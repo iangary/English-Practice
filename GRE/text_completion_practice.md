@@ -101,18 +101,17 @@ eliminate it entirely.
    "grew ___ as neither would budge" = conflict, i.e., "contentious";
    "instead became a ___ standoff lasting months" directly supports
    "protracted" (the sentence literally states the duration).
-6. **(B) iconoclastic** — "Far from being a ___... who merely repeated
-   conventional wisdom" is a negation; the rest of the sentence
-   ("challenging assumptions") directly describes an iconoclast, so the
-   word negated must mean the opposite of iconoclastic — but note the
-   blank itself is what's being described as NOT true, so re-read
-   carefully: here the blank is describing what she is NOT, and the
-   sentence confirms she IS the opposite of unoriginal — so the correct
-   single-word answer describing what she is "far from being" is actually
-   "derivative" (unoriginal, merely repeating others). **Correct answer:
-   (A) derivative.** (This question is a deliberate trap on
-   "iconoclastic" — reread it if you picked B, and note why structure
-   matters more than vocabulary recognition here.)
+6. **(A) derivative** — "Far from being a ___" negates whatever fills the
+   blank, and the rest of the sentence ("challenging assumptions her
+   entire field had taken for granted") describes someone original, not
+   derivative. So the blank names what she is *not*: unoriginal, i.e.
+   "derivative." "Iconoclastic" (B) is wrong precisely because it's a
+   near-synonym of what the sentence actually says she *is* — picking it
+   means you matched the blank to the sentence's overall positive tone
+   instead of tracking what the negation "far from being" actually
+   requires. That's the trap: read "far from being X" as "she is the
+   opposite of X," then find the word that means the opposite of
+   "original," not a word that restates "original" itself.
 7. **(A) indifferent, (C) unconcerned** — "Despite demanding boss"
    signals contrast; "letting it pass without comment" = he didn't care
    this time.

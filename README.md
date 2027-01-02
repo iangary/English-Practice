@@ -12,6 +12,7 @@ file doesn't have a timer attached to it, it's not a drill, it's trivia.
 | Folder | Contents |
 |---|---|
 | `STUDY_PLAN.md` | The 10-week schedule. Start here. |
+| `DAY_02_ASSIGNMENT.md` | Today's specific assignment from your coach. Check here first each session. |
 | `PROGRESS_LOG.md` | Your scorecard. Fill it in after every drill — no exceptions. |
 | `IELTS/` | Writing Task 2, Academic Reading, Speaking cue cards, vocabulary |
 | `TOEFL/` | Independent + Integrated Writing, Reading, Speaking tasks |
